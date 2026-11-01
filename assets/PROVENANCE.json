@@ -1,14 +1,31 @@
 {
   "schema": 1,
   "description": "RIFT architecture, visual comparisons and benchmark data.",
-  "qualitative_rate_convention": "Each method uses its own lowest-rate point; starred rates are entropy estimates.",
+  "qualitative_rate_convention": "Rates follow each figure's source. Paper Figure 1 retains its printed rate labels; the historical comparison panel and interactive gallery use each method's own lowest-rate point, with stars marking entropy estimates.",
   "rd_baseline_convention": "Dashed 1080p baselines are published figure data with their original evaluation conventions.",
   "files": [
     {
       "path": "assets/teaser.png",
       "content": "qualitative_teaser",
-      "bytes": 1780503,
-      "sha256": "7df370eb8516bde27ec26e3610c48b6e29e242f3057435f9456b0101c4802e7a"
+      "bytes": 6890990,
+      "sha256": "682d375a404881b462a6e8fc6d702dbea7d768f4a834335547b466cf932451d8",
+      "source": {
+        "document": "RIFT.pdf",
+        "document_sha256": "8e87fdde465696dff3b5d6852f5a153dde95aacf24007b7644292cfe0ac6329e",
+        "page": 2,
+        "figure": 1,
+        "crop_pdf_points": [
+          107.0,
+          81.5,
+          505.0,
+          294.5
+        ],
+        "render_dpi": 600,
+        "render_method": "PyMuPDF RGB rendering of the original PDF figure; no redrawing or relabeling",
+        "width": 3318,
+        "height": 1776
+      },
+      "rate_convention": "Bitrates are retained exactly as printed in Figure 1 of RIFT.pdf."
     },
     {
       "path": "assets/qualitative.png",
@@ -25,8 +42,24 @@
     {
       "path": "assets/framework.png",
       "content": "architecture",
-      "bytes": 797853,
-      "sha256": "268f111574b597e9d30d136b4ae8608b8852d7450d75d41c6b76768c04a2b783"
+      "bytes": 821793,
+      "sha256": "e96c61470cda1353016ad14c0af6e7a10903d1a7bda5170e96d35b67812d7773",
+      "source": {
+        "document": "RIFT.pdf",
+        "document_sha256": "8e87fdde465696dff3b5d6852f5a153dde95aacf24007b7644292cfe0ac6329e",
+        "page": 4,
+        "figure": 2,
+        "crop_pdf_points": [
+          107.0,
+          81.5,
+          505.0,
+          294.5
+        ],
+        "render_dpi": 600,
+        "render_method": "PyMuPDF RGB rendering of the original PDF figure; no redrawing or relabeling",
+        "width": 3318,
+        "height": 1776
+      }
     },
     {
       "path": "docs/benchmarks/DATASET_METRICS.csv",

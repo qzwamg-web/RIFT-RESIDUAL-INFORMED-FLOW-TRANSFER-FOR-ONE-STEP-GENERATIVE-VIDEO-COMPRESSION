@@ -38,7 +38,7 @@ Jiaqi Zhang<sup>1†</sup>
 
 ![RIFT 论文主观效果图](assets/teaser.png)
 
-<p align="center"><em>原始 1080p MCL-JCV 展示图。各方法采用自身最低码率点，星号表示熵估计码率；图中不构成同码率比较。</em></p>
+<p align="center"><em>论文 Figure 1：超低码率下的主观质量对比。图像、标签和码率均直接取自论文原图。</em></p>
 
 ## 方法概览
 
@@ -52,6 +52,8 @@ RIFT 将可熵编码的视频 latent 表示与预训练视频流模型连接起�
 - **共享恢复端**：训练与推理使用同一恢复实现和条件适配模块。
 
 ![RIFT 原始架构图](assets/framework.png)
+
+<p align="center"><em>论文 Figure 2：RIFT 总体框架与恢复模块。直接从论文 PDF 提取。</em></p>
 
 最终 latent 的数学表达为：
 

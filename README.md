@@ -39,7 +39,7 @@ Jiaqi Zhang<sup>1†</sup>
 
 ![RIFT qualitative teaser](assets/teaser.png)
 
-<p align="center"><em>Native1080p MCL-JCV examples. Each method uses its own lowest-rate operating point; starred baseline rates are entropy estimates. These are not matched-bitrate comparisons.</em></p>
+<p align="center"><em>Figure 1 from the paper: qualitative comparison at ultra-low bitrates. Images, labels and bitrates are reproduced directly from the original figure.</em></p>
 
 ## Overview
 
@@ -53,6 +53,8 @@ This repository provides the research implementation of RIFT, including latent e
 - **Shared restoration pipeline:** training and inference use the same restoration code and conditioning adapters.
 
 ![RIFT framework](assets/framework.png)
+
+<p align="center"><em>Figure 2 from the paper: RIFT overview and restoration modules. Extracted directly from the paper PDF.</em></p>
 
 The final latent has the form
 
