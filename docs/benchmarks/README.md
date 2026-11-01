@@ -17,6 +17,8 @@ RIFT evaluation, baseline evaluation or published figures with figure/page
 references. Published curves are not local reproductions. Points are not
 smoothed, extrapolated or synthesized.
 
+Regenerate the figure with `python scripts/plot_benchmarks.py`.
+
 ## Qualitative examples
 
 Each method uses its own lowest-rate point. GLC rates marked with a star are

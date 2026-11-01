@@ -38,8 +38,6 @@ Jiaqi Zhang<sup>1†</sup>
 
 ![RIFT 论文主观效果图](assets/teaser.png)
 
-<p align="center"><em>论文 Figure 1：超低码率下的主观质量对比。图像、标签和码率均直接取自论文原图。</em></p>
-
 ## 方法概览
 
 RIFT 将可熵编码的视频 latent 表示与预训练视频流模型连接起来，利用解码端可获得的压缩信息，完成**每个 GOP 一次 DiT 前向**的生成式恢复。残差强度、方向和增益模块共同控制解码 latent 的修正，再经 VAE 重建视频。
@@ -52,8 +50,6 @@ RIFT 将可熵编码的视频 latent 表示与预训练视频流模型连接起�
 - **共享恢复端**：训练与推理使用同一恢复实现和条件适配模块。
 
 ![RIFT 原始架构图](assets/framework.png)
-
-<p align="center"><em>论文 Figure 2：RIFT 总体框架与恢复模块。直接从论文 PDF 提取。</em></p>
 
 最终 latent 的数学表达为：
 
@@ -115,7 +111,7 @@ $$\hat z = z_q + a\,d,$$
 
 ![1080p 感知质量率失真曲线](assets/rd_perceptual_1080p.png)
 
-**红色实线为 RIFT 结果，虚线基线为已发表论文的读图曲线。** 外部曲线保留各自原始码率及评测口径。[曲线来源](docs/benchmarks/README.md)。
+[完整实验数据与评测协议](docs/benchmarks/README.md)。
 
 以下为 **QP63** 的数据集汇总；[完整 CSV](docs/benchmarks/DATASET_METRICS.csv) 包含两种分辨率、三个数据集、四个 QP 的 24 行汇总，覆盖 336 个视频×分辨率×QP 结果。
 

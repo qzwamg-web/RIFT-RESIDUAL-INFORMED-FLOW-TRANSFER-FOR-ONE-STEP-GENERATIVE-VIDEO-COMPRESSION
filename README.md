@@ -39,8 +39,6 @@ Jiaqi Zhang<sup>1†</sup>
 
 ![RIFT qualitative teaser](assets/teaser.png)
 
-<p align="center"><em>Figure 1 from the paper: qualitative comparison at ultra-low bitrates. Images, labels and bitrates are reproduced directly from the original figure.</em></p>
-
 ## Overview
 
 RIFT combines an entropy-coded latent video representation with a pretrained video flow model. Decoder-visible compression information conditions a **single whole-GOP DiT forward**. Residual strength, direction and gain modules produce a correction to the decoded latent before VAE reconstruction.
@@ -53,8 +51,6 @@ This repository provides the research implementation of RIFT, including latent e
 - **Shared restoration pipeline:** training and inference use the same restoration code and conditioning adapters.
 
 ![RIFT framework](assets/framework.png)
-
-<p align="center"><em>Figure 2 from the paper: RIFT overview and restoration modules. Extracted directly from the paper PDF.</em></p>
 
 The final latent has the form
 
@@ -116,7 +112,7 @@ The original sequence-bpp and displayed-frame LPIPS labels are retained. Each me
 
 ![1080p perceptual rate-distortion curves](assets/rd_perceptual_1080p.png)
 
-**Solid red curves show RIFT results. Dashed baseline curves are digitized published references**, with their original rate and evaluation conventions. [Figure provenance](docs/benchmarks/README.md).
+[Benchmark data and evaluation protocol](docs/benchmarks/README.md).
 
 These **QP63** rows come from the released [dataset metrics CSV](docs/benchmarks/DATASET_METRICS.csv).
 

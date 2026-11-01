@@ -36,8 +36,13 @@
     {
       "path": "assets/rd_perceptual_1080p.png",
       "content": "perceptual_rate_distortion",
-      "bytes": 404164,
-      "sha256": "565c58ff371c413801af06cd52c1f031ca2267275abc886b98be1f5eb018026e"
+      "bytes": 404292,
+      "sha256": "e8b34aedefd9df97ce5952462fcdb6d6374e77d0151b2cd0358108220ef42d85",
+      "source": {
+        "data": "docs/benchmarks/PLOTTED_POINTS.csv",
+        "script": "scripts/plot_benchmarks.py",
+        "description": "Same published CSV curve points; presentation export without footer text."
+      }
     },
     {
       "path": "assets/framework.png",
