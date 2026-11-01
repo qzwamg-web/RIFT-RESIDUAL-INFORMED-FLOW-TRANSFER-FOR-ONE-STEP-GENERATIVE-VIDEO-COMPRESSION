@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: If you use RIFT, please cite the paper using the preferred citation below.
+type: software
+title: 'RIFT: Residual-Informed Flow Transfer for One-Step Generative Video Compression'
+authors:
+- family-names: Wang
+  given-names: Qizhe
+  affiliation: School of Computer Science, Peking University
+- family-names: Fu
+  given-names: Jiaye
+  affiliation: School of Electronic and Computer Engineering, Peking University
+- family-names: Ye
+  given-names: Feng
+  affiliation: Wangxuan Institute of Computer Technology, Peking University
+- family-names: Tang
+  given-names: Haocheng
+  affiliation: School of Computer Science, Peking University
+- family-names: Song
+  given-names: Zetian
+  affiliation: School of Computer Science, Peking University
+- family-names: Jia
+  given-names: Chuanmin
+  affiliation: Wangxuan Institute of Computer Technology, Peking University
+- family-names: Ma
+  given-names: Siwei
+  affiliation: School of Computer Science, Peking University
+- family-names: Zhang
+  given-names: Jiaqi
+  affiliation: School of Computer Science, Peking University
+repository-code: https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION
+url: https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION
+preferred-citation:
+  type: unpublished
+  title: 'RIFT: Residual-Informed Flow Transfer for One-Step Generative Video Compression'
+  authors:
+  - family-names: Wang
+    given-names: Qizhe
+    affiliation: School of Computer Science, Peking University
+  - family-names: Fu
+    given-names: Jiaye
+    affiliation: School of Electronic and Computer Engineering, Peking University
+  - family-names: Ye
+    given-names: Feng
+    affiliation: Wangxuan Institute of Computer Technology, Peking University
+  - family-names: Tang
+    given-names: Haocheng
+    affiliation: School of Computer Science, Peking University
+  - family-names: Song
+    given-names: Zetian
+    affiliation: School of Computer Science, Peking University
+  - family-names: Jia
+    given-names: Chuanmin
+    affiliation: Wangxuan Institute of Computer Technology, Peking University
+  - family-names: Ma
+    given-names: Siwei
+    affiliation: School of Computer Science, Peking University
+  - family-names: Zhang
+    given-names: Jiaqi
+    affiliation: School of Computer Science, Peking University
+  year: 2026
+  notes: 'Preprint. Qizhe Wang and Jiaye Fu contributed equally. Corresponding author:
+    Jiaqi Zhang.'
+  url: https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION

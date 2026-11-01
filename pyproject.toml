@@ -8,7 +8,16 @@ version = "0.1.0"
 description = "Residual-Informed Flow Transfer for One-Step Generative Video Compression"
 readme = "README.md"
 requires-python = ">=3.10,<3.12"
-authors = [{name = "jyfu0809", email = "jyfu0809@gmail.com"}]
+authors = [
+    {name = "Qizhe Wang"},
+    {name = "Jiaye Fu"},
+    {name = "Feng Ye"},
+    {name = "Haocheng Tang"},
+    {name = "Zetian Song"},
+    {name = "Chuanmin Jia"},
+    {name = "Siwei Ma"},
+    {name = "Jiaqi Zhang"},
+]
 license = {text = "Proprietary"}
 dependencies = [
     "torch>=2.1",

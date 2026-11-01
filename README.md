@@ -3,6 +3,25 @@
 # RIFT
 ### Residual-Informed Flow Transfer for One-Step Generative Video Compression
 
+<p align="center">
+Qizhe Wang<sup>1*</sup> ·
+Jiaye Fu<sup>2*</sup> ·
+Feng Ye<sup>3</sup> ·
+Haocheng Tang<sup>1</sup> ·
+Zetian Song<sup>1</sup> ·
+Chuanmin Jia<sup>3</sup> ·
+Siwei Ma<sup>1</sup> ·
+Jiaqi Zhang<sup>1†</sup>
+</p>
+
+<p align="center">
+<sup>1</sup> School of Computer Science, Peking University<br>
+<sup>2</sup> School of Electronic and Computer Engineering, Peking University<br>
+<sup>3</sup> Wangxuan Institute of Computer Technology, Peking University
+</p>
+
+<p align="center"><sub>* Equal contribution. † Corresponding author.</sub></p>
+
 **Learned latent compression · residual-informed restoration · one DiT forward per GOP**
 
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11-3776AB?logo=python&logoColor=white)](pyproject.toml)
@@ -10,7 +29,7 @@
 [![Endpoint](https://img.shields.io/badge/Model-RIFT-0F766E)](docs/FRAMEWORK.md)
 [![Benchmarks](https://img.shields.io/badge/Benchmarks-42%20videos-8B5CF6)](docs/benchmarks/DATASET_METRICS.csv)
 
-[Overview](#overview) · [Interactive comparisons](#interactive-comparisons) · [Benchmarks](#benchmarks) · [Quick start](#quick-start) · [Documentation](#documentation)
+[Overview](#overview) · [Interactive comparisons](#interactive-comparisons) · [Benchmarks](#benchmarks) · [Quick start](#quick-start) · [Documentation](#documentation) · [Citation](#citation)
 
 **English** | [简体中文](README.zh-CN.md)
 
@@ -213,6 +232,22 @@ third_party/      Vendored DCVC/Wan sources with upstream notices
 | Benchmark provenance | [docs/benchmarks/README.md](docs/benchmarks/README.md) |
 | Quantization | [docs/CODEC_QUANTIZATION.md](docs/CODEC_QUANTIZATION.md) |
 | Third-party attribution | [third_party/VERSIONS.md](third_party/VERSIONS.md) |
+
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@misc{wang2026rift,
+  title = {RIFT: Residual-Informed Flow Transfer for One-Step Generative Video Compression},
+  author = {Qizhe Wang and Jiaye Fu and Feng Ye and Haocheng Tang and Zetian Song and Chuanmin Jia and Siwei Ma and Jiaqi Zhang},
+  year = {2026},
+  note = {Preprint},
+  url = {https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION}
+}
+```
+
+Author order, affiliations and contribution markers follow the paper. For code questions, please [open an issue](https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/issues).
 
 ## Acknowledgments and licensing
 
