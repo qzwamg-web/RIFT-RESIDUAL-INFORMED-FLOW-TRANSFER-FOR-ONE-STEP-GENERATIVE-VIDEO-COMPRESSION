@@ -108,6 +108,10 @@ The original sequence-bpp and displayed-frame LPIPS labels are retained. Each me
 
 </details>
 
+## VAE-lite codec experiment
+
+[View the I+4P reconstruction videos, rate–distortion plots and timing](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/experiments/vae-lite-p4/) for the progressive codec-only experiment. The page records checkpoint provenance and the actual payload rates.
+
 ## Benchmarks
 
 ![1080p perceptual rate-distortion curves](assets/rd_perceptual_1080p.png)

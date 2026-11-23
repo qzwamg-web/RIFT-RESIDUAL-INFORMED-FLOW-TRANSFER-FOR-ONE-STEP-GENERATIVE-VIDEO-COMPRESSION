@@ -1,0 +1,206 @@
+{
+  "parent": {
+    "global_step": 7016,
+    "source": "HEVC_B",
+    "rates": {
+      "10": {
+        "frames": 75,
+        "gops": 15,
+        "qi": 33,
+        "qp": 10,
+        "padded_shape": [
+          1088,
+          1920
+        ],
+        "actual_bytes": 1733601,
+        "seconds": [
+          1.8081330694258213,
+          1.8032802995294333,
+          1.8057719934731722
+        ],
+        "fps": 41.53348278247857,
+        "I_packet_ms": 52.261846140027046,
+        "P4_packet_ms": 67.85011477768421,
+        "I_packet_p95_ms": 52.67423205077648,
+        "P4_packet_p95_ms": 68.73101741075516,
+        "packet_scope": "entropy decode and synthesis through YUV pixels; whole benchmark also includes RGB"
+      },
+      "42": {
+        "frames": 75,
+        "gops": 15,
+        "qi": 63,
+        "qp": 42,
+        "padded_shape": [
+          1088,
+          1920
+        ],
+        "actual_bytes": 3953803,
+        "seconds": [
+          1.8623070009052753,
+          1.8639798294752836,
+          1.8659785389900208
+        ],
+        "fps": 40.236486905071686,
+        "I_packet_ms": 54.533950984478,
+        "P4_packet_ms": 69.44609992206097,
+        "I_packet_p95_ms": 57.41467513144016,
+        "P4_packet_p95_ms": 71.25211507081985,
+        "packet_scope": "entropy decode and synthesis through YUV pixels; whole benchmark also includes RGB"
+      }
+    }
+  },
+  "warm_start": {
+    "global_step": 0,
+    "source": "HEVC_B",
+    "rates": {
+      "10": {
+        "frames": 75,
+        "gops": 15,
+        "qi": 33,
+        "qp": 10,
+        "padded_shape": [
+          1088,
+          1920
+        ],
+        "actual_bytes": 1733738,
+        "seconds": [
+          1.8173868600279093,
+          1.8156915344297886,
+          1.8151756450533867
+        ],
+        "fps": 41.30657580201446,
+        "I_packet_ms": 51.878638565540314,
+        "P4_packet_ms": 68.17314773797989,
+        "I_packet_p95_ms": 52.88485623896122,
+        "P4_packet_p95_ms": 68.72965395450592,
+        "packet_scope": "entropy decode and synthesis through YUV pixels; whole benchmark also includes RGB"
+      },
+      "42": {
+        "frames": 75,
+        "gops": 15,
+        "qi": 63,
+        "qp": 42,
+        "padded_shape": [
+          1088,
+          1920
+        ],
+        "actual_bytes": 3953939,
+        "seconds": [
+          1.8789917510002851,
+          1.8771444335579872,
+          1.8771926201879978
+        ],
+        "fps": 39.95327873837948,
+        "I_packet_ms": 54.75044436752796,
+        "P4_packet_ms": 69.27155330777168,
+        "I_packet_p95_ms": 58.712201192975044,
+        "P4_packet_p95_ms": 71.08237408101559,
+        "packet_scope": "entropy decode and synthesis through YUV pixels; whole benchmark also includes RGB"
+      }
+    }
+  },
+  "paired_quality": {
+    "reference": "parent",
+    "label": "warm_start",
+    "step": 0,
+    "speed": {
+      "10": {
+        "fps": -0.22690698046411484,
+        "I_packet_ms": -0.3832075744867325,
+        "P4_packet_ms": 0.3230329602956772
+      },
+      "42": {
+        "fps": -0.28320816669220505,
+        "I_packet_ms": 0.2164933830499649,
+        "P4_packet_ms": -0.17454661428928375
+      }
+    },
+    "I": {
+      "33": {
+        "samples": 5,
+        "before": {
+          "payload_bpp": 0.3000919117647059,
+          "psnr": 25.652159118652342,
+          "lpips": 0.37753946185112,
+          "dists": 0.1438676118850708,
+          "grid16": 0.002889938000589609
+        },
+        "current": {
+          "payload_bpp": 0.30009267769607845,
+          "psnr": 25.65216178894043,
+          "lpips": 0.37753992676734927,
+          "dists": 0.14386748075485228,
+          "grid16": 0.0028899493627250195
+        },
+        "rate_not_increased": 4
+      },
+      "63": {
+        "samples": 5,
+        "before": {
+          "payload_bpp": 0.6253967524509804,
+          "psnr": 26.500768661499023,
+          "lpips": 0.3464046597480774,
+          "dists": 0.13256186246871948,
+          "grid16": 0.0030016996897757053
+        },
+        "current": {
+          "payload_bpp": 0.6253959865196078,
+          "psnr": 26.50077133178711,
+          "lpips": 0.34640299081802367,
+          "dists": 0.13256162405014038,
+          "grid16": 0.003001708257943392
+        },
+        "rate_not_increased": 5
+      }
+    },
+    "P": {
+      "10": {
+        "samples": 5,
+        "before": {
+          "payload_bpp": 0.03469381893382353,
+          "psnr": 22.81242389678955,
+          "lpips": 0.4879608079791069,
+          "dists": 0.20234509706497192,
+          "grid16": 0.0032256856793537736
+        },
+        "current": {
+          "payload_bpp": 0.03469381893382353,
+          "psnr": 22.81242561340332,
+          "lpips": 0.48795962035655976,
+          "dists": 0.202344211935997,
+          "grid16": 0.003225681616459042
+        },
+        "rate_not_increased": 5
+      },
+      "42": {
+        "samples": 5,
+        "before": {
+          "payload_bpp": 0.09646675857843137,
+          "psnr": 23.05890235900879,
+          "lpips": 0.47000461369752883,
+          "dists": 0.1975878357887268,
+          "grid16": 0.0031557653564959764
+        },
+        "current": {
+          "payload_bpp": 0.09646675857843137,
+          "psnr": 23.058903217315674,
+          "lpips": 0.4700026705861092,
+          "dists": 0.19758817851543425,
+          "grid16": 0.0031557663227431477
+        },
+        "rate_not_increased": 4
+      }
+    }
+  },
+  "scope": {
+    "resolution": [
+      1920,
+      1080
+    ],
+    "device": "NVIDIA H800",
+    "source": "HEVC-B BQTerrace",
+    "timing_frames": 75,
+    "quality_frames": 25,
+    "independent_gop_frames": 5
+  }
+}

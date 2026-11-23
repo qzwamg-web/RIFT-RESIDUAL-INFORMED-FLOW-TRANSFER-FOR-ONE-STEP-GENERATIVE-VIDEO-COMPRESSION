@@ -107,6 +107,10 @@ $$\hat z = z_q + a\,d,$$
 
 </details>
 
+## VAE-lite 编解码实验
+
+[查看 I＋4P 重建视频、率失真图和测速](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/experiments/vae-lite-p4/)。页面标明了渐进式 codec 的检查点和各自实际码率。
+
 ## 实验结果
 
 ![1080p 感知质量率失真曲线](assets/rd_perceptual_1080p.png)
