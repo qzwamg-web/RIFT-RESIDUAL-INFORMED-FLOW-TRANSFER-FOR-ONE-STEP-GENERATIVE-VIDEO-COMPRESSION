@@ -108,13 +108,17 @@ The original sequence-bpp and displayed-frame LPIPS labels are retained. Each me
 
 </details>
 
-## VAE-lite codec experiment
+## Revised results
 
-[View the I+4P reconstruction videos, rate–distortion plots and timing](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/experiments/vae-lite-p4/) for the progressive codec-only experiment. The page records checkpoint provenance and the actual payload rates.
+[Open the revised results gallery](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/) for 12 visual comparison sheets, the 10-sequence 1080p video, and all four updated rate–quality plots.
+
+[![BQTerrace comparison with VVC, DCVC-UF and generative codecs](docs/rebuttal/media/qualitative/01-bqterrace.jpg)](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#stills)
 
 ## Benchmarks
 
-![1080p perceptual rate-distortion curves](assets/rd_perceptual_1080p.png)
+![Revised 1080p perceptual rate–distortion curves](docs/rebuttal/media/rd-perceptual-1080p.png)
+
+The revised 1080p figure includes VVC, DCVC-UF, GVC-RT, GVC1D, and YoDA. See the [revised results](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#rd) for the corresponding PSNR and temporal curves and the corrected 720p comparison.
 
 [Benchmark data and evaluation protocol](docs/benchmarks/README.md).
 

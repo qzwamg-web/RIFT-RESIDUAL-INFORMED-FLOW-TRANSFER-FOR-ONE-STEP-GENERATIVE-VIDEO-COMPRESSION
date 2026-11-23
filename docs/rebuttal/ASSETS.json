@@ -1,0 +1,108 @@
+{
+  "media/rd-perceptual-1080p.png": {
+    "source": "RIFT_rebuttal.pdf",
+    "figure": 3,
+    "page": 7,
+    "bytes": 322644,
+    "sha256": "f14ab3adfc9b5f4e712f89531251261e2696f6c48a7c32b872ab456a47ae9442"
+  },
+  "media/rd-720p.png": {
+    "source": "RIFT_rebuttal.pdf",
+    "figure": 8,
+    "page": 18,
+    "bytes": 260278,
+    "sha256": "f8eb03b8baeb74245017cddf57bab87b4b2bbacbdfe8233097325f6706cca988"
+  },
+  "media/rd-psnr-1080p.png": {
+    "source": "RIFT_rebuttal.pdf",
+    "figure": 9,
+    "page": 18,
+    "bytes": 113909,
+    "sha256": "52b0697db47d93acaf74166411413019b4ec0e5f8a477d627ef502d4c459bd28"
+  },
+  "media/rd-temporal-1080p.png": {
+    "source": "RIFT_rebuttal.pdf",
+    "figure": 13,
+    "page": 22,
+    "bytes": 141439,
+    "sha256": "38fadb248966207fcba2c8aa0c5c509897ab7eba0087d7278c593b55b9cc308f"
+  },
+  "media/qualitative/01-bqterrace.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "01_BQTerrace_8methods.jpg",
+    "bytes": 454092,
+    "sha256": "4e07f2b3511c61e10b19fda5a949671922485fa51f605ad1f12850dd02cae7b0"
+  },
+  "media/qualitative/02-readysteadygo.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "02_ReadySteadyGo_8methods.jpg",
+    "bytes": 528471,
+    "sha256": "23804b47211c3e4c1e3e153fe4ba366700b23d530df44ae5469cf53723c16863"
+  },
+  "media/qualitative/03-cactus.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "03_Cactus_8methods.jpg",
+    "bytes": 544016,
+    "sha256": "2fe2d12c5e86367ac0d9733a9edabaa543ee24bfb833312e52618aaced16bafd"
+  },
+  "media/qualitative/04-parkscene.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "04_ParkScene_8methods.jpg",
+    "bytes": 482473,
+    "sha256": "a4f9f7acf1cee6f92378bdf4f95ef2d851298ddc2627f1fb5f3a64abd65372ed"
+  },
+  "media/qualitative/05-honeybee.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "05_HoneyBee_8methods.jpg",
+    "bytes": 470205,
+    "sha256": "2b9ff571490bbf1bc869f763895897e4506f406e0d938a7209a810074817f52e"
+  },
+  "media/qualitative/06-jockey.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "06_Jockey_8methods.jpg",
+    "bytes": 408103,
+    "sha256": "6b1e832b4556327c711c5ceffc255fa77c728e689fd4c044ff181fb66fe078b1"
+  },
+  "media/qualitative/07-yachtride.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "07_YachtRide_8methods.jpg",
+    "bytes": 405012,
+    "sha256": "e18bab1cc5c80e111188d675898344f1592f83c227d540866cb8f3ff0f9b8464"
+  },
+  "media/qualitative/08-bosphorus.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "08_Bosphorus_8methods.jpg",
+    "bytes": 409998,
+    "sha256": "0875f8f1ba16a7d8f526ca1f623dba02f237d1cb0ec0ed478ae782eb67893921"
+  },
+  "media/qualitative/09-kimono.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "09_Kimono_8methods.jpg",
+    "bytes": 410539,
+    "sha256": "8680003d90b247bad3a1cf7545c362af49714a0c5fa91b04b58bddd9baff61cb"
+  },
+  "media/qualitative/10-beauty.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "10_Beauty_8methods.jpg",
+    "bytes": 324659,
+    "sha256": "37cb7a25393de2b8bc5e41d73cd76f8985929f8865360fd8b4163baba8bb3813"
+  },
+  "media/qualitative/11-shakendry.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "11_ShakeNDry_8methods.jpg",
+    "bytes": 523096,
+    "sha256": "ffcc56ae864dfcd20d1bc80758edc54b52cc2310f50febb8d8a45fb272c1c003"
+  },
+  "media/qualitative/12-basketballdrive.jpg": {
+    "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
+    "member": "12_BasketballDrive_8methods.jpg",
+    "bytes": 373232,
+    "sha256": "ea88f9d165f05446ac2ff540c825712bfc255f72cd7e8a8134f62c7368331aa6"
+  },
+  "media/rift-10-sequences.mp4": {
+    "source": "RIFT.zip from the rebuttal supplement",
+    "member": "RIFT.mp4",
+    "bytes": 74060829,
+    "sha256": "3c35db2442fcd1c83e5d115bcf594d94a7853cbb6ccf002964709cce2dc1a755"
+  }
+}

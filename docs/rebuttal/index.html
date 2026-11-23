@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RIFT — Revised experiments</title>
+  <style>
+    :root { font: 17px/1.55 system-ui, sans-serif; color: #162035; background: #f6f8fb; }
+    body { margin: 0; }
+    main { max-width: 1160px; margin: auto; padding: 36px 24px 64px; }
+    a { color: #1c52a5; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+    h1 { font-size: clamp(2rem, 5vw, 3.3rem); line-height: 1.1; margin: 36px 0 12px; }
+    h2 { font-size: 1.55rem; margin: 44px 0 10px; }
+    h3 { margin: 0 0 12px; font-size: 1.06rem; }
+    p { max-width: 76ch; }
+    video, img { display: block; width: 100%; height: auto; border-radius: 5px; }
+    video { background: #111827; }
+    figure { margin: 0; padding: 14px; background: #fff; border: 1px solid #dce2ec; border-radius: 9px; }
+    figcaption { margin-top: 10px; }
+    .curves { display: grid; gap: 16px; }
+    .scenes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Project links">
+      <a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION">RIFT repository</a>
+      <a href="../comparisons/">Original interactive gallery</a>
+      <a href="#rd">Rate–distortion</a>
+      <a href="#video">Video</a>
+      <a href="#stills">Visual comparisons</a>
+    </nav>
+    <h1>RIFT revised experiments</h1>
+    <p>Expanded codec comparisons from the revised RIFT manuscript and rebuttal supplement on HEVC-B, UVG, and MCL-JCV.</p>
+    <section id="rd">
+      <h2>Rate–distortion and temporal quality</h2>
+      <div class="curves">
+        <figure>
+          <h3>1080p perceptual quality</h3>
+          <a href="media/rd-perceptual-1080p.png"><img src="media/rd-perceptual-1080p.png" alt="1080p LPIPS-VGG, LPIPS-Alex, DISTS and Patch FID versus bitrate across three datasets"></a>
+          <figcaption>Figure 3 in the revised manuscript.</figcaption>
+        </figure>
+        <figure>
+          <h3>1080p PSNR</h3>
+          <a href="media/rd-psnr-1080p.png"><img src="media/rd-psnr-1080p.png" loading="lazy" alt="1080p PSNR versus bitrate across three datasets"></a>
+          <figcaption>Figure 9 in the revised manuscript.</figcaption>
+        </figure>
+        <figure>
+          <h3>720p rate–distortion</h3>
+          <a href="media/rd-720p.png"><img src="media/rd-720p.png" loading="lazy" alt="720p PSNR, LPIPS-VGG, DISTS and Patch FID versus bitrate across three datasets"></a>
+          <figcaption>Figure 8 covers DCVC-RT, DCVC-FM, GLC-Video, GVC-RT, and RIFT.</figcaption>
+        </figure>
+        <figure>
+          <h3>1080p temporal quality</h3>
+          <a href="media/rd-temporal-1080p.png"><img src="media/rd-temporal-1080p.png" loading="lazy" alt="1080p Ewarp and FloLPIPS versus bitrate across three datasets"></a>
+          <figcaption>Figure 13 uses 95 adjacent pairs per 96-frame sequence, including GOP boundaries, within a shared 1888 × 1080 view. GLC-Video and GVC1D use entropy-estimated rates for this temporal comparison.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="video">
+      <h2>Ten-sequence comparison video</h2>
+      <video controls playsinline preload="none" poster="media/video-poster.jpg">
+        <source src="media/rift-10-sequences.mp4" type="video/mp4">
+        <a href="media/rift-10-sequences.mp4">Open the comparison video</a>
+      </video>
+      <p>Original, RIFT, GVC-RT, GLC-Video, GVC1D and YoDA in overview and detail views. The original 1080p rebuttal video runs for 2 minutes at 25 FPS. <a href="media/rift-10-sequences.mp4" download>Download MP4</a></p>
+    </section>
+    <section id="stills">
+      <h2>Visual comparisons across 12 sequences</h2>
+      <p>Each sheet compares the original with RIFT, VVC (VTM-17.0), DCVC-UF, GVC-RT, GLC-Video, GVC1D and YoDA. The sheets label each method’s operating point and mark estimated rates with an asterisk.</p>
+      <div class="scenes">
+        <figure><a href="media/qualitative/01-bqterrace.jpg"><img src="media/qualitative/01-bqterrace.jpg" loading="lazy" alt="BQTerrace visual comparison"></a><figcaption>BQTerrace</figcaption></figure>
+        <figure><a href="media/qualitative/02-readysteadygo.jpg"><img src="media/qualitative/02-readysteadygo.jpg" loading="lazy" alt="ReadySteadyGo visual comparison"></a><figcaption>ReadySteadyGo</figcaption></figure>
+        <figure><a href="media/qualitative/03-cactus.jpg"><img src="media/qualitative/03-cactus.jpg" loading="lazy" alt="Cactus visual comparison"></a><figcaption>Cactus</figcaption></figure>
+        <figure><a href="media/qualitative/04-parkscene.jpg"><img src="media/qualitative/04-parkscene.jpg" loading="lazy" alt="ParkScene visual comparison"></a><figcaption>ParkScene</figcaption></figure>
+        <figure><a href="media/qualitative/05-honeybee.jpg"><img src="media/qualitative/05-honeybee.jpg" loading="lazy" alt="HoneyBee visual comparison"></a><figcaption>HoneyBee</figcaption></figure>
+        <figure><a href="media/qualitative/06-jockey.jpg"><img src="media/qualitative/06-jockey.jpg" loading="lazy" alt="Jockey visual comparison"></a><figcaption>Jockey</figcaption></figure>
+        <figure><a href="media/qualitative/07-yachtride.jpg"><img src="media/qualitative/07-yachtride.jpg" loading="lazy" alt="YachtRide visual comparison"></a><figcaption>YachtRide</figcaption></figure>
+        <figure><a href="media/qualitative/08-bosphorus.jpg"><img src="media/qualitative/08-bosphorus.jpg" loading="lazy" alt="Bosphorus visual comparison"></a><figcaption>Bosphorus</figcaption></figure>
+        <figure><a href="media/qualitative/09-kimono.jpg"><img src="media/qualitative/09-kimono.jpg" loading="lazy" alt="Kimono visual comparison"></a><figcaption>Kimono</figcaption></figure>
+        <figure><a href="media/qualitative/10-beauty.jpg"><img src="media/qualitative/10-beauty.jpg" loading="lazy" alt="Beauty visual comparison"></a><figcaption>Beauty</figcaption></figure>
+        <figure><a href="media/qualitative/11-shakendry.jpg"><img src="media/qualitative/11-shakendry.jpg" loading="lazy" alt="ShakeNDry visual comparison"></a><figcaption>ShakeNDry</figcaption></figure>
+        <figure><a href="media/qualitative/12-basketballdrive.jpg"><img src="media/qualitative/12-basketballdrive.jpg" loading="lazy" alt="BasketballDrive visual comparison"></a><figcaption>BasketballDrive</figcaption></figure>
+      </div>
+    </section>
+    <p><a href="ASSETS.json">Asset provenance and checksums</a></p>
+  </main>
+</body>
+</html>

@@ -107,13 +107,17 @@ $$\hat z = z_q + a\,d,$$
 
 </details>
 
-## VAE-lite 编解码实验
+## 修订结果
 
-[查看 I＋4P 重建视频、率失真图和测速](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/experiments/vae-lite-p4/)。页面标明了渐进式 codec 的检查点和各自实际码率。
+[查看修订结果展示页](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/)，包括 12 个序列的主观对比图、10 个序列的 1080p 对比视频，以及 4 组更新后的率–质量曲线。
+
+[![BQTerrace 与 VVC、DCVC-UF 和生成式 codec 的主观对比](docs/rebuttal/media/qualitative/01-bqterrace.jpg)](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#stills)
 
 ## 实验结果
 
-![1080p 感知质量率失真曲线](assets/rd_perceptual_1080p.png)
+![修订后的 1080p 感知质量率失真曲线](docs/rebuttal/media/rd-perceptual-1080p.png)
+
+修订后的 1080p 图包含 VVC、DCVC-UF、GVC-RT、GVC1D 和 YoDA。1080p PSNR、时序曲线和修正后的 720p 曲线见[修订结果](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#rd)。
 
 [完整实验数据与评测协议](docs/benchmarks/README.md)。
 
