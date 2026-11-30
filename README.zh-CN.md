@@ -4,11 +4,9 @@
 ### Residual-Informed Flow Transfer for One-Step Generative Video Compression
 
 <p align="center">
-Qizhe Wang<sup>1*</sup> ·
-Jiaye Fu<sup>2*</sup> ·
+Qizhe Wang<sup>1</sup> ·
+Jiaye Fu<sup>2</sup> ·
 Feng Ye<sup>3</sup> ·
-Haocheng Tang<sup>1</sup> ·
-Zetian Song<sup>1</sup> ·
 Chuanmin Jia<sup>3</sup> ·
 Siwei Ma<sup>1</sup> ·
 Jiaqi Zhang<sup>1†</sup>
@@ -20,7 +18,7 @@ Jiaqi Zhang<sup>1†</sup>
 <sup>3</sup> Wangxuan Institute of Computer Technology, Peking University
 </p>
 
-<p align="center"><sub>* 共同一作。† 通讯作者。</sub></p>
+<p align="center"><sub>† 通讯作者。</sub></p>
 
 **残差信息引导的一步生成式视频压缩**
 
@@ -36,32 +34,25 @@ Jiaqi Zhang<sup>1†</sup>
 
 </div>
 
-![RIFT 论文主观效果图](assets/teaser.png)
+[**论文图表、主观对比与视频**](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/)
 
 ## 方法概览
 
-RIFT 将可熵编码的视频 latent 表示与预训练视频流模型连接起来，利用解码端可获得的压缩信息，完成**每个 GOP 一次 DiT 前向**的生成式恢复。残差强度、方向和增益模块共同控制解码 latent 的修正，再经 VAE 重建视频。
+RIFT 将预训练视频流模型迁移到实际压缩残差。相近的解码 latent 在不同 QP 下仍可能需要不同方向的修复。RIFT 用码流侧可见的证据，在每个 GOP 的一次 DiT 前向中形成时空修复提议。
 
-本仓库提供 RIFT 的研究实现，包含 latent 熵编解码、一步恢复、训练、评测和交互式视觉对比。
+- QP 查表用于时间嵌入。码率 token 与池化 latent token 用于 cross-attention。
+- 时序可靠度调节 self-attention，局部 latent 调制在 patch embedding 前注入。
+- DiT 给出初始方向与幅度。RGI 根据多尺度误差和局部 full-band RMS 细调方向、校准增益，再由冻结的 VAE 解码器重建。
 
-- **一步恢复**：固定 QP 时间表下，对整段 latent 进行一次 Wan 调用。
-- **残差信息引导**：使用 codec/QP 条件、局部全频残差强度与方向、增益调制。
-- **真实熵编解码**：I/P latent 变换、区域量化与 rANS payload 统计。
-- **共享恢复端**：训练与推理使用同一恢复实现和条件适配模块。
+![RIFT 架构](assets/framework.png)
 
-![RIFT 原始架构图](assets/framework.png)
+<details><summary>RGI 模块细节</summary>
 
-最终 latent 的数学表达为：
+![RGI 模块细节](assets/rgi-components.png)
 
-$$\hat z = z_q + a\,d,$$
+</details>
 
-其中 $z_q$ 是 codec 解码的 latent，$d$ 是每个位置的通道单位方向，$a$ 是局部修正幅度。
-
-| Codec QP | 0 | 16 | 39 | 63 |
-|---|---:|---:|---:|---:|
-| Wan 时间 | 520 | 640 | 800 | 960 |
-
-[框架细节](docs/FRAMEWORK.md) · [量化说明](docs/CODEC_QUANTIZATION.md)
+[架构与四条条件路径](docs/FRAMEWORK.md) · [区域量化](docs/CODEC_QUANTIZATION.md)
 
 ## 交互对比
 
@@ -109,42 +100,24 @@ $$\hat z = z_q + a\,d,$$
 
 ## 修订结果
 
-[查看修订结果展示页](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/)，包括 12 个序列的主观对比图、10 个序列的 1080p 对比视频，以及 4 组更新后的率–质量曲线。
+[查看论文图表与视频](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/) · [码率与画质曲线](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#rd) · [八方法对比](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#stills)
 
-[![BQTerrace 与 VVC、DCVC-UF 和生成式 codec 的主观对比](docs/rebuttal/media/qualitative/01-bqterrace.jpg)](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#stills)
+[![当前 1080p 感知码率–失真曲线](docs/rebuttal/media/rd-perceptual-1080p.png)](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#rd)
 
 ## 实验结果
 
-![修订后的 1080p 感知质量率失真曲线](docs/rebuttal/media/rd-perceptual-1080p.png)
+下表列出当前论文 QP63 的示例点，1080p 与放缩后 720p 采用各自的实验协议。[数据和来源](docs/benchmarks/README.md) · [测试口径](docs/TESTING.md)
 
-修订后的 1080p 图包含 VVC、DCVC-UF、GVC-RT、GVC1D 和 YoDA。1080p PSNR、时序曲线和修正后的 720p 曲线见[修订结果](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#rd)。
-
-[完整实验数据与评测协议](docs/benchmarks/README.md)。
-
-以下为 **QP63** 的数据集汇总；[完整 CSV](docs/benchmarks/DATASET_METRICS.csv) 包含两种分辨率、三个数据集、四个 QP 的 24 行汇总，覆盖 336 个视频×分辨率×QP 结果。
-
-| 分辨率 | 数据集 | 视频数 | Payload bpp | PSNR ↑ | LPIPS-VGG ↓ | DISTS ↓ | Patch FID ↓ |
+| 分辨率 | 数据集 | 视频数 | bpp | PSNR ↑ | LPIPS-VGG ↓ | DISTS ↓ | Patch FID ↓ |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1080p | HEVC-B | 5 | 0.006201 | 26.1360 | 0.3042 | 0.0725 | 26.9219 |
-| 1080p | UVG | 7 | 0.005290 | 28.9444 | 0.2734 | 0.0792 | 25.9373 |
-| 1080p | MCL-JCV | 30 | 0.005376 | 28.0211 | 0.2946 | 0.0932 | 15.2820 |
-| 720p | HEVC-B | 5 | 0.006745 | 25.6649 | 0.3039 | 0.0783 | 36.5654 |
-| 720p | UVG | 7 | 0.005369 | 28.8629 | 0.2765 | 0.0867 | 35.2644 |
-| 720p | MCL-JCV | 30 | 0.005886 | 27.3766 | 0.3048 | 0.1024 | 22.6745 |
+| 1080p | HEVC-B | 5 | 0.006247 | 26.1360 | 0.3042 | 0.0725 | 26.9219 |
+| 1080p | UVG | 7 | 0.005329 | 28.9444 | 0.2734 | 0.0792 | 25.9373 |
+| 1080p | MCL-JCV | 30 | 0.005415 | 28.0211 | 0.2946 | 0.0932 | 15.2820 |
+| 720p | HEVC-B | 5 | 0.007078 | 25.4002 | 0.2714 | 0.0702 | 34.2786 |
+| 720p | UVG | 7 | 0.005981 | 27.9999 | 0.2492 | 0.0766 | 29.2159 |
+| 720p | MCL-JCV | 30 | 0.006243 | 27.3362 | 0.2672 | 0.0875 | 19.7422 |
 
-<details>
-<summary><strong>评测协议</strong></summary>
-
-- HEVC-B / UVG / MCL-JCV 分别为 5 / 7 / 30 个视频。
-- 编码并评分首 96 个真实帧，GOP 为 25 / 25 / 25 / 21，不复制尾帧。
-- 1080p：反射补边至 1920×1088 编码，重建后裁回 1920×1080 评分。
-- 720p：从原始视频中心裁出 1280×736 编码，再中心裁至 1280×720 评分，不缩放。
-- 码率为实际 rANS payload 比特数除以编码帧数×编码画布像素；不计容器和 header。
-- 空间指标使用浮点重建；FID 汇总数据集的双网格 256-patch 特征。
-
-输入几何、码率统计和指标聚合方式见[评测说明](docs/TESTING.md)。
-
-</details>
+1080p 空间曲线对应原始画面大小。720p 曲线对源视频先做双三次抗混叠放缩。1080p 时序对比在 1888×1080 共同视野中计算 95 对邻帧，包含 GOP 边界。
 
 ## 快速开始
 
@@ -226,7 +199,7 @@ python scripts/final.py speed --devices 0 --output outputs/speed
 ```bibtex
 @misc{wang2026rift,
   title = {RIFT: Residual-Informed Flow Transfer for One-Step Generative Video Compression},
-  author = {Qizhe Wang and Jiaye Fu and Feng Ye and Haocheng Tang and Zetian Song and Chuanmin Jia and Siwei Ma and Jiaqi Zhang},
+  author = {Qizhe Wang and Jiaye Fu and Feng Ye and Chuanmin Jia and Siwei Ma and Jiaqi Zhang},
   year = {2026},
   note = {Preprint},
   url = {https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION}

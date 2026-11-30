@@ -12,12 +12,6 @@ authors:
 - family-names: Ye
   given-names: Feng
   affiliation: Wangxuan Institute of Computer Technology, Peking University
-- family-names: Tang
-  given-names: Haocheng
-  affiliation: School of Computer Science, Peking University
-- family-names: Song
-  given-names: Zetian
-  affiliation: School of Computer Science, Peking University
 - family-names: Jia
   given-names: Chuanmin
   affiliation: Wangxuan Institute of Computer Technology, Peking University
@@ -42,12 +36,6 @@ preferred-citation:
   - family-names: Ye
     given-names: Feng
     affiliation: Wangxuan Institute of Computer Technology, Peking University
-  - family-names: Tang
-    given-names: Haocheng
-    affiliation: School of Computer Science, Peking University
-  - family-names: Song
-    given-names: Zetian
-    affiliation: School of Computer Science, Peking University
   - family-names: Jia
     given-names: Chuanmin
     affiliation: Wangxuan Institute of Computer Technology, Peking University
@@ -58,6 +46,5 @@ preferred-citation:
     given-names: Jiaqi
     affiliation: School of Computer Science, Peking University
   year: 2026
-  notes: 'Preprint. Qizhe Wang and Jiaye Fu contributed equally. Corresponding author:
-    Jiaqi Zhang.'
+  notes: 'Manuscript. Corresponding author: Jiaqi Zhang.'
   url: https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION

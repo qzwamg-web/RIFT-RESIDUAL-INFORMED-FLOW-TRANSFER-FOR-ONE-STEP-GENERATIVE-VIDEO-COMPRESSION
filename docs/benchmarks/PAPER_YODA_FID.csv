@@ -1,0 +1,13 @@
+resolution,method,dataset,rate,metric,bpp,value,family,videos,geometry,rate_type,source
+1080,YoDA,UVG,fig6_1,fid,0.00550900,23.4754,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7
+1080,YoDA,UVG,fig6_2,fid,0.01002400,15.8620,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7
+1080,YoDA,UVG,fig6_3,fid,0.01644801,12.7963,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7
+1080,YoDA,UVG,fig6_4,fid,0.02473799,9.8116,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7
+1080,YoDA,HEVC_B,fig6_1,fid,0.00663702,34.0848,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7
+1080,YoDA,HEVC_B,fig6_2,fid,0.01067702,23.7740,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7
+1080,YoDA,HEVC_B,fig6_3,fid,0.01731899,19.4848,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7
+1080,YoDA,HEVC_B,fig6_4,fid,0.02500901,17.4161,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7
+1080,YoDA,MCL-JCV,fig6_1,fid,0.00819800,13.3466,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7
+1080,YoDA,MCL-JCV,fig6_2,fid,0.01306999,9.9531,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7
+1080,YoDA,MCL-JCV,fig6_3,fid,0.01995499,8.4692,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7
+1080,YoDA,MCL-JCV,fig6_4,fid,0.02754299,7.7689,yoda_paper_fig6,,1080p (FID sampling unspecified),digitized_paper_bpp,https://arxiv.org/pdf/2601.01141v1#page=7

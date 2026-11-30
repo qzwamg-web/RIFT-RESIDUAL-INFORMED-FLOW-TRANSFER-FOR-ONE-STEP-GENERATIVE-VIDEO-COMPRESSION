@@ -1,0 +1,665 @@
+resolution,method,dataset,rate,metric,bpp,value,family,videos,geometry,rate_type
+1080,GVC-RT,HEVC_B,0,psnr,0.0024603587962962964,23.608894364039106,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,0,lpips_vgg,0.0024603587962962964,0.3915471799050768,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,0,lpips_alex,0.0024603587962962964,0.26386102264126143,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,0,dists,0.0024603587962962964,0.11880312090118725,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,3,psnr,0.005564999678497942,25.220423730214435,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,3,lpips_vgg,0.005564999678497942,0.32956558379034206,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,3,lpips_alex,0.005564999678497942,0.20083498219028115,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,3,dists,0.005564999678497942,0.09983641306559246,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,6,psnr,0.011010641718106996,26.29442168076833,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,6,lpips_vgg,0.011010641718106996,0.2904154570462803,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,6,lpips_alex,0.011010641718106996,0.16788641998233894,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,6,dists,0.011010641718106996,0.08855040545264879,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,9,psnr,0.019621005336934155,26.91477275292079,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,9,lpips_vgg,0.019621005336934155,0.2669107266701758,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,9,lpips_alex,0.019621005336934155,0.14945662127186857,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,9,dists,0.019621005336934155,0.08120155110955239,local_native1080,5,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,0,psnr,0.002723896712105625,25.151305218537644,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,0,lpips_vgg,0.002723896712105625,0.3574873429412643,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,0,lpips_alex,0.002723896712105625,0.2234761815932062,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,0,dists,0.002723896712105625,0.13666773467428156,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,3,psnr,0.00602546832133059,26.816684157318537,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,3,lpips_vgg,0.00602546832133059,0.2937061410707732,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,3,lpips_alex,0.00602546832133059,0.16207664396174046,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,3,dists,0.00602546832133059,0.10803188851310146,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,6,psnr,0.011770963273748287,27.924124327633116,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,6,lpips_vgg,0.011770963273748287,0.2540153440191514,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,6,lpips_alex,0.011770963273748287,0.13037145143090229,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,6,dists,0.011770963273748287,0.0922944789752364,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,9,psnr,0.020908008884173525,28.602416214015754,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,9,lpips_vgg,0.020908008884173525,0.23055957998925206,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,9,lpips_alex,0.020908008884173525,0.11359391224881013,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,MCL-JCV,9,dists,0.020908008884173525,0.08274804691059723,local_native1080,30,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,0,psnr,0.0019037801752645502,25.40222284623555,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,0,lpips_vgg,0.0019037801752645502,0.33490141583163113,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,0,lpips_alex,0.0019037801752645502,0.21655060142456065,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,0,dists,0.0019037801752645502,0.11769834613161427,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,3,psnr,0.004599104157480894,27.251659535226366,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,3,lpips_vgg,0.004599104157480894,0.27292765333272867,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,3,lpips_alex,0.004599104157480894,0.15963713903467927,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,3,dists,0.004599104157480894,0.09358722077948707,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,6,psnr,0.009833381558641977,28.459471870036356,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,6,lpips_vgg,0.009833381558641977,0.2374598508745077,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,6,lpips_alex,0.009833381558641977,0.128294586691828,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,6,dists,0.009833381558641977,0.0796722447765725,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,9,psnr,0.018651080706202233,29.16227316856384,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,9,lpips_vgg,0.018651080706202233,0.21699255181565172,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,9,lpips_alex,0.018651080706202233,0.1116806407836044,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,GVC-RT,UVG,9,dists,0.018651080706202233,0.07107747674343132,local_native1080,7,1920x1080 native scoring,actual_complete_NAL_stream
+1080,RIFT,HEVC_B,0,psnr,0.019552637924382714,28.602974224090577,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,0,lpips_vgg,0.019552637924382714,0.22591227053975066,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,0,lpips_alex,0.019552637924382714,0.1094554175467541,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,0,dists,0.019552637924382714,0.04685076909760634,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,0,fid,0.019552637924382714,13.475912798953573,local_native1080,5,1920x1080 native patch grid,actual_rANS_payload
+1080,RIFT,HEVC_B,16,psnr,0.012710366833847736,27.747238516807556,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,16,lpips_vgg,0.012710366833847736,0.24995354404672981,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,16,lpips_alex,0.012710366833847736,0.12612716327421367,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,16,dists,0.012710366833847736,0.05420111976563931,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,16,fid,0.012710366833847736,17.180839426706996,local_native1080,5,1920x1080 native patch grid,actual_rANS_payload
+1080,RIFT,HEVC_B,39,psnr,0.009890158822016461,27.213509972890222,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,39,lpips_vgg,0.009890158822016461,0.2656522912594179,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,39,lpips_alex,0.009890158822016461,0.13821645127609372,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,39,dists,0.009890158822016461,0.058613433688879016,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,39,fid,0.009890158822016461,20.365828868274207,local_native1080,5,1920x1080 native patch grid,actual_rANS_payload
+1080,RIFT,HEVC_B,63,psnr,0.006246664416152263,26.13598565260569,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,63,lpips_vgg,0.006246664416152263,0.30422099341327946,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,63,lpips_alex,0.006246664416152263,0.1688849388776968,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,63,dists,0.006246664416152263,0.07251474844912688,local_native1080,5,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,HEVC_B,63,fid,0.006246664416152263,26.92189473240569,local_native1080,5,1920x1080 native patch grid,actual_rANS_payload
+1080,RIFT,MCL-JCV,0,psnr,0.017191686224708506,30.649514909585317,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,0,lpips_vgg,0.017191686224708506,0.22051286967729936,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,0,lpips_alex,0.017191686224708506,0.09845038223106206,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,0,dists,0.017191686224708506,0.05807982730782694,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,0,fid,0.017191686224708506,7.77502519350918,local_native1080,30,1920x1080 native patch grid,actual_rANS_payload
+1080,RIFT,MCL-JCV,16,psnr,0.010855601369598768,29.74435296323564,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,16,lpips_vgg,0.010855601369598768,0.24502815169592695,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,16,lpips_alex,0.010855601369598768,0.11599629263315969,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,16,dists,0.010855601369598768,0.0688591699840294,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,16,fid,0.010855601369598768,9.989318009963654,local_native1080,30,1920x1080 native patch grid,actual_rANS_payload
+1080,RIFT,MCL-JCV,39,psnr,0.0085045438957476,29.20350221130583,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,39,lpips_vgg,0.0085045438957476,0.25971658373148077,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,39,lpips_alex,0.0085045438957476,0.12802191720240647,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,39,dists,0.0085045438957476,0.0756302302496301,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,39,fid,0.0085045438957476,11.709459709361681,local_native1080,30,1920x1080 native patch grid,actual_rANS_payload
+1080,RIFT,MCL-JCV,63,psnr,0.005415406110682443,28.021099013752405,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,63,lpips_vgg,0.005415406110682443,0.29464325718581674,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,63,lpips_alex,0.005415406110682443,0.15644981971838406,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,63,dists,0.005415406110682443,0.09317026707447237,local_native1080,30,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,MCL-JCV,63,fid,0.005415406110682443,15.281999379184697,local_native1080,30,1920x1080 native patch grid,actual_rANS_payload
+1080,RIFT,UVG,0,psnr,0.01670474169606114,31.634026518889833,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,0,lpips_vgg,0.01670474169606114,0.20120251540183312,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,0,lpips_alex,0.01670474169606114,0.09467921787983782,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,0,dists,0.01670474169606114,0.04764675668307713,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,0,fid,0.01670474169606114,12.767918084117639,local_native1080,7,1920x1080 native patch grid,actual_rANS_payload
+1080,RIFT,UVG,16,psnr,0.010650766093474429,30.773468051637924,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,16,lpips_vgg,0.010650766093474429,0.22444084067163722,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,16,lpips_alex,0.010650766093474429,0.11160886053195489,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,16,dists,0.010650766093474429,0.058694425881618544,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,16,fid,0.010650766093474429,18.274925706662316,local_native1080,7,1920x1080 native patch grid,actual_rANS_payload
+1080,RIFT,UVG,39,psnr,0.008355918852880659,30.18775207088107,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,39,lpips_vgg,0.008355918852880659,0.24057527686957095,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,39,lpips_alex,0.008355918852880659,0.12545836306664918,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,39,dists,0.008355918852880659,0.06533207336351984,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,39,fid,0.008355918852880659,21.378251478416757,local_native1080,7,1920x1080 native patch grid,actual_rANS_payload
+1080,RIFT,UVG,63,psnr,0.005329493680188125,28.944439907868706,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,63,lpips_vgg,0.005329493680188125,0.2733549529775268,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,63,lpips_alex,0.005329493680188125,0.14370061101258866,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,63,dists,0.005329493680188125,0.07917843031741324,local_native1080,7,1920x1080 native scoring,actual_rANS_payload
+1080,RIFT,UVG,63,fid,0.005329493680188125,25.937288198942156,local_native1080,7,1920x1080 native patch grid,actual_rANS_payload
+1080,YoDA,HEVC_B,1,psnr,0.026143671231995885,26.99781611760457,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,1,lpips_vgg,0.026143671231995885,0.27623549255852897,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,1,lpips_alex,0.026143671231995885,0.0883971161674708,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,1,dists,0.026143671231995885,0.039536818986137715,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,2,psnr,0.01766024466306584,26.4001162648201,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,2,lpips_vgg,0.01766024466306584,0.29667565875376267,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,2,lpips_alex,0.01766024466306584,0.10005963128060102,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,2,dists,0.01766024466306584,0.044255911186337475,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,4,psnr,0.011706098894032922,25.51751152276993,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,4,lpips_vgg,0.011706098894032922,0.32628202314178145,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,4,lpips_alex,0.011706098894032922,0.12075208767006795,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,4,dists,0.011706098894032922,0.050973938405513765,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,8,psnr,0.0066006944444444455,24.137720274925233,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,8,lpips_vgg,0.0066006944444444455,0.37154485589514175,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,8,lpips_alex,0.0066006944444444455,0.15927769723348317,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,HEVC_B,8,dists,0.0066006944444444455,0.06828933358192443,local_native1080,5,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,MCL-JCV,2,psnr,0.01968063459147805,29.494910853438903,local_native1080,30,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,MCL-JCV,2,lpips_alex,0.01968063459147805,0.07262843385235301,local_native1080,30,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,MCL-JCV,2,dists,0.01968063459147805,0.04670450279696119,local_native1080,30,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,MCL-JCV,4,psnr,0.013977226937585734,28.588346356153487,local_native1080,30,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,MCL-JCV,4,lpips_alex,0.013977226937585734,0.0871035896642651,local_native1080,30,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,MCL-JCV,4,dists,0.013977226937585734,0.05379096155779231,local_native1080,30,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,MCL-JCV,8,psnr,0.008555295674725651,27.185367558399836,local_native1080,30,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,MCL-JCV,8,lpips_alex,0.008555295674725651,0.11826685408984,local_native1080,30,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,MCL-JCV,8,dists,0.008555295674725651,0.07162472543617089,local_native1080,30,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,1,psnr,0.024628079530423282,30.19950104043597,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,1,lpips_alex,0.024628079530423282,0.06708990432698989,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,1,dists,0.024628079530423282,0.037952402872698646,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,2,psnr,0.01568180252425044,29.406442066033684,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,2,lpips_alex,0.01568180252425044,0.07793185833863736,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,2,dists,0.01568180252425044,0.04426291079393456,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,4,psnr,0.01016453441909171,28.274791967301145,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,4,lpips_alex,0.01016453441909171,0.09506950442058344,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,4,dists,0.01016453441909171,0.053018449140446525,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,8,psnr,0.005621911283803645,26.682892543928965,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,8,lpips_alex,0.005621911283803645,0.1278998023675134,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,YoDA,UVG,8,dists,0.005621911283803645,0.07036481717867511,local_native1080,7,1920x1080 native scoring,actual_entropy_payload_and_NAL_container
+1080,GVC1D,HEVC_B,0,psnr,0.0021352769907251566,24.166311220328012,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,0,lpips_vgg,0.0021352769907251566,0.37266988661140205,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,0,lpips_alex,0.0021352769907251566,0.1978072493647536,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,0,dists,0.0021352769907251566,0.11041739856203396,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,0,fid,0.0021352769907251566,40.04285372578835,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,2,psnr,0.004330872951282394,25.385062857468924,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,2,lpips_vgg,0.004330872951282394,0.33432232209791735,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,2,lpips_alex,0.004330872951282394,0.15719344431223967,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,2,dists,0.004330872951282394,0.09328219393889109,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,2,fid,0.004330872951282394,32.79026342385106,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,4,psnr,0.007902788437534999,26.317661142349245,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,4,lpips_vgg,0.007902788437534999,0.3075027151033282,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,4,lpips_alex,0.007902788437534999,0.13281177799217403,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,4,dists,0.007902788437534999,0.08213146142661572,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,4,fid,0.007902788437534999,27.91921744107782,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,7,psnr,0.015287630366690364,27.095803038279218,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,7,lpips_vgg,0.015287630366690364,0.28600845821201804,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,7,lpips_alex,0.015287630366690364,0.1147066345748802,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,7,dists,0.015287630366690364,0.07414529807865619,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,HEVC_B,7,fid,0.015287630366690364,24.30123868590772,local_native1080,5,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,0,psnr,0.0022289977544223427,27.003503062327702,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,0,lpips_vgg,0.0022289977544223427,0.3374491148524814,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,0,lpips_alex,0.0022289977544223427,0.1531877647011748,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,0,dists,0.0022289977544223427,0.11613653935492038,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,0,fid,0.0022289977544223427,20.893148888158123,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,2,psnr,0.0043268212418504795,28.36180855366918,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,2,lpips_vgg,0.0043268212418504795,0.30131880420053164,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,2,lpips_alex,0.0043268212418504795,0.11848431537445218,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,2,dists,0.0043268212418504795,0.09811401766621405,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,2,fid,0.0043268212418504795,16.821662581889882,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,4,psnr,0.007526864200454866,29.38477810621261,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,4,lpips_vgg,0.007526864200454866,0.27499747336324715,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,4,lpips_alex,0.007526864200454866,0.0979509264515299,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,4,dists,0.007526864200454866,0.08652804709143108,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,4,fid,0.007526864200454866,14.077468456634506,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,7,psnr,0.014184438904187805,30.24432386557261,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,7,lpips_vgg,0.014184438904187805,0.2529040437502165,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,7,lpips_alex,0.014184438904187805,0.0836654213716328,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,7,dists,0.014184438904187805,0.0782655180742343,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,MCL-JCV,7,fid,0.014184438904187805,11.880033597324086,local_native1080,30,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,0,psnr,0.0014055827692312818,26.854629706768765,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,0,lpips_vgg,0.0014055827692312818,0.34289591715094586,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,0,lpips_alex,0.0014055827692312818,0.1679441213740834,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,0,dists,0.0014055827692312818,0.11865834066910404,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,0,fid,0.0014055827692312818,36.24012911046003,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,2,psnr,0.002985264691276799,28.184463793323154,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,2,lpips_vgg,0.002985264691276799,0.3092010074649893,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,2,lpips_alex,0.002985264691276799,0.13449269201650862,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,2,dists,0.002985264691276799,0.10312527223002343,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,2,fid,0.002985264691276799,30.74812378910201,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,4,psnr,0.005851061442710332,29.276705089069555,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,4,lpips_vgg,0.005851061442710332,0.28299111868476584,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,4,lpips_alex,0.005851061442710332,0.11256922846881763,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,4,dists,0.005851061442710332,0.09252059938652175,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,4,fid,0.005851061442710332,25.363298008021843,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,7,psnr,0.012785972761694365,30.304043151083448,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,7,lpips_vgg,0.012785972761694365,0.2583471306910118,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,7,lpips_alex,0.012785972761694365,0.0952910767602069,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,7,dists,0.012785972761694365,0.08371664681250139,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC1D,UVG,7,fid,0.012785972761694365,20.95881071555317,local_native1080,7,edgepad2048x1280 then native1920x1080 unpadding,estimated_entropy_forward_no_public_bitstream
+1080,GVC-RT,HEVC_B,0,fid,0.0024603587962962964,60.561496923953996,local_native1080,5,1920x1080 native patch grid,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,3,fid,0.005564999678497942,40.89923361313578,local_native1080,5,1920x1080 native patch grid,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,6,fid,0.011010641718106996,30.964338433789692,local_native1080,5,1920x1080 native patch grid,actual_complete_NAL_stream
+1080,GVC-RT,HEVC_B,9,fid,0.019621005336934155,25.5855680739416,local_native1080,5,1920x1080 native patch grid,actual_complete_NAL_stream
+1080,DCVC-FM,HEVC_B,reported_bpp_0.00123899941552,dists,0.0012389994155184718,0.3012919440830587,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.00518299968798,dists,0.005182999687981815,0.1984849794685848,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.021182999326,dists,0.021182999325965818,0.14109499024733174,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.0816829809896,dists,0.08168298098955008,0.10594401727305625,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.00176899978473,dists,0.0017689997847255697,0.25791898058460383,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.00707899879397,dists,0.007078998793967394,0.17858000599894552,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.0261689929341,dists,0.026168992934144323,0.13312902255975934,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.0965109445447,dists,0.09651094454473552,0.10449899615015146,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,HEVC_B,reported_bpp_0.00260000104527,dists,0.002600001045267106,0.09600000046666568,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,HEVC_B,reported_bpp_0.00519999791645,dists,0.005199997916452651,0.08699999568337347,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,HEVC_B,reported_bpp_0.0119999990096,dists,0.011999999009625908,0.07799999090008136,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,HEVC_B,reported_bpp_0.0146000036052,dists,0.014600003605229034,0.07500003208306694,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,HEVC_B,reported_bpp_0.018099992452,dists,0.01809999245199625,0.07300003814968248,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.00747099886525,dists,0.00747099886525006,0.10052197975594035,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0104950034742,dists,0.01049500347415661,0.09186898537374355,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0144560055522,dists,0.014456005552220886,0.08588902340442273,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0187610052681,dists,0.01876100526807827,0.08261898936954393,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,PLVC,HEVC_B,reported_bpp_0.0225997523064,dists,0.022599752306383315,0.09674586749742253,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,PLVC,HEVC_B,reported_bpp_0.0473558970164,dists,0.047355897016354065,0.07569745368985425,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,PLVC,HEVC_B,reported_bpp_0.0915975147874,dists,0.09159751478740692,0.06262559498039466,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.00571431716264,dists,0.0057143171626406735,0.12252666131637935,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.00968935084125,dists,0.009689350841246317,0.10888019496235446,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.0136342430249,dists,0.013634243024900376,0.08848146316497318,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.019478575194,dists,0.019478575194036424,0.0724645718410395,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.0261960206747,dists,0.026196020674728572,0.06852984092284942,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0203369909702,dists,0.020336990970187183,0.14819298276929427,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0298220025791,dists,0.02982200257910182,0.13454497642828234,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0479719929144,dists,0.047971992914407645,0.12009900016344965,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0797330483022,dists,0.0797330483021955,0.1080029798748221,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.00123900031569,fid,0.0012390003156910665,190.58346613365754,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.00518300001772,fid,0.00518300001772275,136.88736453765802,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.0211830038632,fid,0.021183003863201117,78.66607849986838,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.00176900077815,fid,0.0017690007781475002,166.68654994828435,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.00707899822206,fid,0.007078998222055196,112.94998248565624,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.026168974971,fid,0.026168974970965462,68.85727267863825,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.00747100407218,fid,0.007471004072176157,34.83017836210631,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0104950007119,fid,0.010495000711949696,31.629660258364893,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0144559879993,fid,0.014455987999318916,29.639235920826575,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0187609952821,fid,0.01876099528213623,28.735610136338646,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,PLVC,HEVC_B,reported_bpp_0.0225997383283,fid,0.022599738328338424,33.11853428771973,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,PLVC,HEVC_B,reported_bpp_0.047355851499,fid,0.047355851499009095,20.555847203298732,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.00571431726786,fid,0.005714317267859523,52.12209464343982,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.00968934864957,fid,0.009689348649573857,46.807253782509356,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.0136342377837,fid,0.013634237783738443,38.82518956265294,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.0194785644875,fid,0.019478564487479293,30.448655987423233,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.0261960237082,fid,0.026196023708210094,30.299017594432577,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0203369957102,fid,0.020336995710174298,83.9933855717547,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0298219803033,fid,0.029821980303258205,70.94644127032545,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0479719850251,fid,0.04797198502510949,57.11347021267048,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.00123900006388,lpips_alex,0.0012390000638816368,0.5479979778353246,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.00518299903155,lpips_alex,0.005182999031553251,0.3672699506595981,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.0211829999647,lpips_alex,0.02118299996469435,0.24467902337080383,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.0816829643023,lpips_alex,0.081682964302253,0.17720899226778042,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.00176900060101,lpips_alex,0.0017690006010058627,0.4920569850635613,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.00707900035524,lpips_alex,0.007079000355240383,0.3303159717900226,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.0261689927623,lpips_alex,0.026168992762340495,0.2351549733428424,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.0965109220316,lpips_alex,0.09651092203162462,0.17696300072222382,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,HEVC_B,reported_bpp_0.00259999998403,lpips_alex,0.0025999999840327754,0.22599998549369826,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,HEVC_B,reported_bpp_0.00519999934195,lpips_alex,0.005199999341953396,0.2070000207280347,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,HEVC_B,reported_bpp_0.0119999957398,lpips_alex,0.011999995739826949,0.18799998110188865,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,HEVC_B,reported_bpp_0.0145999932698,lpips_alex,0.01459999326982751,0.18199998828849595,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,HEVC_B,reported_bpp_0.0180999934923,lpips_alex,0.018099993492296795,0.175000009149618,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.00747100044303,lpips_alex,0.007471000443033038,0.16152998822761222,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0104950008587,lpips_alex,0.010495000858749819,0.14585405346722746,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0144559953436,lpips_alex,0.014455995343646211,0.13835101188582377,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0187610062295,lpips_alex,0.018761006229474877,0.13496903986707576,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,PLVC,HEVC_B,reported_bpp_0.0225997345927,lpips_alex,0.022599734592683697,0.15718635845042872,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,PLVC,HEVC_B,reported_bpp_0.0473558918264,lpips_alex,0.04735589182638381,0.10529846192319403,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,PLVC,HEVC_B,reported_bpp_0.0915974942519,lpips_alex,0.0915974942518559,0.07240993127776263,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.00571431404859,lpips_alex,0.005714314048586099,0.25649829579278927,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.00968935244991,lpips_alex,0.009689352449905802,0.2214105887524056,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.0136342444796,lpips_alex,0.013634244479561873,0.18220278533563916,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.0194785760652,lpips_alex,0.01947857606520186,0.14855861297966388,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.026196020498,lpips_alex,0.026196020498049883,0.14236727677295313,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0203369917274,lpips_alex,0.02033699172739123,0.2577620155981879,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0298220017064,lpips_alex,0.029822001706391054,0.2323470315040479,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0479719875492,lpips_alex,0.04797198754920148,0.20544202436585524,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0797329683456,lpips_alex,0.07973296834559748,0.18176402804759695,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.00518300102934,lpips_vgg,0.005183001029335691,0.4740509393829736,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.0211829945794,lpips_vgg,0.021182994579445162,0.3623569553610846,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.081682989087,lpips_vgg,0.0816829890870258,0.28040698880997994,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.00707900049822,lpips_vgg,0.007079000498218837,0.4382950046116991,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.0261690077562,lpips_vgg,0.026169007756171703,0.34413897164791707,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.096510991915,lpips_vgg,0.09651099191502664,0.275118031306109,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.00747100064056,lpips_vgg,0.0074710006405593376,0.34686397889410625,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0104950015493,lpips_vgg,0.010495001549301575,0.3280950006150767,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0144560026329,lpips_vgg,0.014456002632859321,0.3167710260035992,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0187610011962,lpips_vgg,0.018761001196158526,0.3109339614097558,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0203370027859,lpips_vgg,0.02033700278589568,0.3684329746263231,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0298219953062,lpips_vgg,0.02982199530617743,0.34063903003909646,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0479719991484,lpips_vgg,0.04797199914840026,0.3100869684821468,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0797329923156,lpips_vgg,0.07973299231558534,0.2833099929032289,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.000880999321127,dists,0.0008809993211269857,0.30831798791127124,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0028369984445,dists,0.002836998444500903,0.22332601522474305,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0119360032368,dists,0.011936003236827449,0.15703597855900664,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0486330095853,dists,0.048633009585317126,0.11486798100124973,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.00115699888721,dists,0.0011569988872117574,0.27473897565728334,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.00411300188856,dists,0.004113001888561267,0.19939902335612336,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.0158539999722,dists,0.015853999972215777,0.14574600339641863,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.0580000400362,dists,0.058000040036214534,0.11166102865777938,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DiffVC,UVG,reported_bpp_0.0240000115043,dists,0.02400001150432949,0.07900000927481865,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DiffVC,UVG,reported_bpp_0.0530000323062,dists,0.053000032306176253,0.05599996145365005,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,UVG,reported_bpp_0.00249999889189,dists,0.0024999988918932353,0.09899997638542446,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,UVG,reported_bpp_0.00529999944314,dists,0.005299999443144881,0.09100000059201718,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,UVG,reported_bpp_0.0123000048954,dists,0.012300004895398653,0.07980003448124717,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,UVG,reported_bpp_0.0150999942855,dists,0.015099994285450639,0.07779999909226376,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,UVG,reported_bpp_0.0191999920787,dists,0.01919999207870223,0.07530002392375379,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.00576899679554,dists,0.005768996795538519,0.09013599105041059,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.00840800109564,dists,0.008408001095635049,0.08450503802968246,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.0119880058952,dists,0.01198800589520907,0.08100004466380206,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.0159250064709,dists,0.015925006470883005,0.07900000927481865,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,PLVC,UVG,reported_bpp_0.0187649979053,dists,0.01876499790530376,0.08701783216689818,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,PLVC,UVG,reported_bpp_0.0422163609098,dists,0.042216360909790224,0.06968829935608434,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,PLVC,UVG,reported_bpp_0.0826065931746,dists,0.08260659317463909,0.05413607235299045,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.0043524247661,dists,0.004352424766102023,0.11562761540541988,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.00793612932085,dists,0.007936129320852142,0.10172201808509229,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.0122138086495,dists,0.012213808649536672,0.09472197710491359,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.018369130463,dists,0.018369130462950706,0.07584880839438346,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.0250630932471,dists,0.025063093247055877,0.06903132720991167,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0126529909885,dists,0.012652990988496116,0.1609790270279028,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0190799994766,dists,0.019079999476632244,0.14619997170196564,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0305910007902,dists,0.030591000790205637,0.1312439925062182,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0483160065285,dists,0.04831600652852821,0.11796696668587892,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.000881002721765,fid,0.00088100272176546,161.64864039985198,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.00283700557644,fid,0.0028370055764386777,113.35889910957806,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0119360029216,fid,0.011936002921639778,71.78840597130205,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0486329727784,fid,0.04863297277842921,42.77595392638283,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.00115700299026,fid,0.0011570029902634147,134.42791906319718,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.00411300317769,fid,0.0041130031776915625,93.95613338399774,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.0158540084278,fid,0.015854008427834545,59.233499010893006,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.0579998815488,fid,0.05799988154877806,39.03030467141347,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.00576900147112,fid,0.005769001471116211,32.850103403446276,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.00840800426451,fid,0.008408004264509553,28.719350088133826,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.0119879948915,fid,0.011987994891480926,27.052127021221565,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.0159250007652,fid,0.01592500076518116,25.995676237295733,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,PLVC,UVG,reported_bpp_0.0187649876376,fid,0.018764987637594245,31.07040385378081,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,PLVC,UVG,reported_bpp_0.0422162984107,fid,0.04221629841065936,22.60054254164586,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.00435242970518,fid,0.004352429705181458,41.253130605993675,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.00793613987475,fid,0.007936139874754796,35.81086612718608,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.0122138080036,fid,0.0122138080035569,33.681072281741635,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.0183691045787,fid,0.01836910457872621,23.638405725360776,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.0250630711844,fid,0.025063071184361376,21.302453866033193,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0126530122382,fid,0.012653012238179403,66.72455962998818,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0190800055851,fid,0.019080005585086268,58.28729830497017,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.030590939725,fid,0.030590939725015396,50.11964281892844,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0483159274939,fid,0.04831592749389154,42.93016719902336,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0008809998879,lpips_alex,0.0008809998878996706,0.441955066420776,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.00283699963316,lpips_alex,0.002836999633157053,0.32432503388359,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0119359996573,lpips_alex,0.011935999657264744,0.2319740088020359,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0486329603384,lpips_alex,0.04863296033838734,0.17107901480418874,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.00115699957105,lpips_alex,0.0011569995710533157,0.40077704064226116,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.00411299967267,lpips_alex,0.004112999672672216,0.29351109738865133,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.0158540013815,lpips_alex,0.015854001381486734,0.21665507918146654,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.0579999793441,lpips_alex,0.05799997934414389,0.16776997196461618,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DiffVC,UVG,reported_bpp_0.0240000117287,lpips_alex,0.024000011728676034,0.14099997318772328,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DiffVC,UVG,reported_bpp_0.0530000247465,lpips_alex,0.053000024746536846,0.09699998444226754,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,UVG,reported_bpp_0.0025,lpips_alex,0.0025000000000002754,0.17499998344920964,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,UVG,reported_bpp_0.00529999867914,lpips_alex,0.005299998679144202,0.15599997567033996,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,UVG,reported_bpp_0.0123000011358,lpips_alex,0.012300001135789333,0.1329999625952175,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,UVG,reported_bpp_0.0151000091548,lpips_alex,0.015100009154785777,0.1259999707051065,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,UVG,reported_bpp_0.0191999930801,lpips_alex,0.01919999308008999,0.12100001621978462,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.00576899842716,lpips_alex,0.005768998427157599,0.14300001059251244,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.00840799913926,lpips_alex,0.00840799913925726,0.1259999707051065,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.0119879969765,lpips_alex,0.011987996976458172,0.11300000562727897,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.0159249937555,lpips_alex,0.015924993755528433,0.10640402518568148,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,PLVC,UVG,reported_bpp_0.0187649989665,lpips_alex,0.018764998966500565,0.11584754949804865,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,PLVC,UVG,reported_bpp_0.0422163567306,lpips_alex,0.04221635673061828,0.09025017101106925,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,PLVC,UVG,reported_bpp_0.0826065011296,lpips_alex,0.08260650112963422,0.06660667308066615,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.00435242430316,lpips_alex,0.004352424303161498,0.20871234756927315,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.00793613107984,lpips_alex,0.007936131079836619,0.16688138312319323,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.0122138049328,lpips_alex,0.012213804932751761,0.15545387898425544,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.0183691152929,lpips_alex,0.01836911529293192,0.12039017581410494,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.0250630932729,lpips_alex,0.02506309327294745,0.11114163638010688,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.012652998269,lpips_alex,0.012652998269010984,0.2341980181419785,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0190800004947,lpips_alex,0.019080000494708944,0.21293097227460644,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0305909725337,lpips_alex,0.03059097253367826,0.19161804761232404,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0483160004946,lpips_alex,0.048316000494641353,0.17451700486278965,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.00283700021601,lpips_vgg,0.0028370002160143597,0.4213570070769913,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0119359999162,lpips_vgg,0.011935999916163372,0.3310589820575407,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0486329957685,lpips_vgg,0.04863299576846905,0.25480698020741654,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.00411300032231,lpips_vgg,0.004113000322313883,0.39287499097663536,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.0158540011498,lpips_vgg,0.01585400114980505,0.31156899598694177,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.0579999945836,lpips_vgg,0.05799999458362407,0.24979501589448883,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.00576900164579,lpips_vgg,0.005769001645793217,0.3086560133037809,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.0084079996984,lpips_vgg,0.008407999698398219,0.2934360169933343,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.0119880025434,lpips_vgg,0.011988002543414499,0.2840419860492096,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.0159250005723,lpips_vgg,0.015925000572349537,0.27892901352568866,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0126529984491,lpips_vgg,0.012652998449062123,0.32813097380149636,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0190799997639,lpips_vgg,0.019079999763914446,0.30404899085365,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0305910101928,lpips_vgg,0.03059101019281366,0.2788499822206294,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0483160143185,lpips_vgg,0.04831601431848676,0.2568650024463338,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.00156299906467,dists,0.0015629990646693866,0.33113500103819254,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.00552599813617,dists,0.0055259981361698105,0.23532499167719068,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.0204549976465,dists,0.020454997646482453,0.16471199036666773,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.070241973679,dists,0.07024197367898741,0.11977101162968107,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.00187999907559,dists,0.001879999075594867,0.30074102228818905,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.00664599722446,dists,0.006645997224455345,0.217203001787177,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.0238600011562,dists,0.023860001156226447,0.15714800796287642,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.0793949747724,dists,0.07939497477244527,0.11881200456290897,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.00150000023023,dists,0.001500000230234493,0.1180000246516325,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.0025,dists,0.00250000000000037,0.1070000185892861,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.0052999980412,dists,0.005299998041203838,0.09799998730067816,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.0111999927148,dists,0.011199992714795727,0.0829999834219265,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.0139999976321,dists,0.013999997632083263,0.08100000864818802,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.0259999918355,dists,0.025999991835546545,0.07899998560552135,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.00756500050031,dists,0.007565000500310993,0.10276200668760538,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0102809960863,dists,0.010280996086314583,0.0926209944726657,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0138159950742,dists,0.013815995074181285,0.08648500004267079,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0176589979025,dists,0.01765899790251731,0.08285802450389868,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,PLVC,MCL-JCV,reported_bpp_0.0226157408594,dists,0.02261574085936048,0.11750198584979266,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,PLVC,MCL-JCV,reported_bpp_0.046841209264,dists,0.04684120926403666,0.08823663118048508,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,PLVC,MCL-JCV,reported_bpp_0.0875360910873,dists,0.08753609108732788,0.07608391484223842,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.00684167155532,dists,0.0068416715553182485,0.12313926571295197,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0108829640014,dists,0.01088296400137007,0.10737270298442136,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0148471177106,dists,0.014847117710637577,0.09046269761421755,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.02096689314,dists,0.020966893139972874,0.07275060746303152,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.027606702475,dists,0.027606702474964558,0.06833120092893041,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0195230057409,dists,0.019523005740875437,0.16728298656178298,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0282009863958,dists,0.02820098639577562,0.15199901657804749,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.043700994954,dists,0.043700994954003536,0.13608002057405544,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.066523004242,dists,0.06652300424196178,0.1226519908821152,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.00156299897845,fid,0.001562998978452198,109.32058824411851,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.00552599865094,fid,0.005525998650939828,78.22343679034542,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.020455002696,fid,0.02045500269602832,53.88309737250793,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.00187999901266,fid,0.0018799990126646697,95.49068255513768,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.00664600339788,fid,0.006646003397880334,67.60509422555165,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.0238600074778,fid,0.023860007477811754,48.413256215625736,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.00756500148406,fid,0.007565001484062328,17.956075759131554,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0102809977937,fid,0.010280997793655388,15.86835099125218,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0138159978481,fid,0.013815997848101376,15.101769273783505,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.017659001957,fid,0.017659001957006145,14.66909403072781,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,PLVC,MCL-JCV,reported_bpp_0.022615746709,fid,0.022615746709032183,24.229398170265046,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,PLVC,MCL-JCV,reported_bpp_0.0468412635171,fid,0.046841263517091045,14.915563805777705,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.00684167793382,fid,0.00684167793381982,26.11583475942812,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0108829658814,fid,0.010882965881406532,21.649596681298174,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0148471087306,fid,0.014847108730582157,18.42092029739214,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0209669154452,fid,0.020966915445167742,14.082432713134205,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0276067102621,fid,0.0276067102621187,14.058942929633217,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0195230104534,fid,0.019523010453423716,55.37797497853929,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0282010173785,fid,0.028201017378543868,49.26416773079092,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0437010452138,fid,0.04370104521380356,42.755451122342556,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.00156299983019,lpips_alex,0.0015629998301872942,0.46253603726510334,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.00552599961328,lpips_alex,0.0055259996132758895,0.3275240104520013,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.020454998398,lpips_alex,0.020454998398006713,0.22820201835909237,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.0702420181748,lpips_alex,0.07024201817478223,0.16903400685789471,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.00187999993521,lpips_alex,0.0018799999352116113,0.41998901851083825,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.00664599878487,lpips_alex,0.00664599878486544,0.3017790032708625,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.0238599819621,lpips_alex,0.02385998196206821,0.21973799446922448,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.0793949587205,lpips_alex,0.07939495872048237,0.16847701272613447,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.00150000036522,lpips_alex,0.0015000003652201907,0.22699996688282897,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.00250000101758,lpips_alex,0.00250000101758075,0.2000000020317244,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.00529999949689,lpips_alex,0.005299999496888092,0.17699997297801884,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.0111999988735,lpips_alex,0.011199998873453606,0.15199997602561377,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.0139999990816,lpips_alex,0.013999999081609508,0.1489999672891843,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,FreeGVC,MCL-JCV,reported_bpp_0.0259999916921,lpips_alex,0.025999991692114754,0.13749998120652174,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.00756499902469,lpips_alex,0.0075649990246861405,0.13072997950596632,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.01028099771,lpips_alex,0.010280997710001709,0.11235099358604594,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0138159965369,lpips_alex,0.01381599653685755,0.10272098545304054,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0176589990086,lpips_alex,0.01765899900856578,0.09799299216424462,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,PLVC,MCL-JCV,reported_bpp_0.0226157228795,lpips_alex,0.022615722879526335,0.14887094444260762,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,PLVC,MCL-JCV,reported_bpp_0.0468411660163,lpips_alex,0.04684116601628757,0.10056787403450662,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,PLVC,MCL-JCV,reported_bpp_0.0875360006241,lpips_alex,0.08753600062410508,0.07600745359687155,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0068416731267,lpips_alex,0.006841673126696716,0.1979437146365035,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.010882965611,lpips_alex,0.010882965611033956,0.17141956419843585,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0148471190942,lpips_alex,0.01484711909421145,0.13791043087056531,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.020966893819,lpips_alex,0.020966893819006235,0.11321922404656337,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.027606702031,lpips_alex,0.027606702031048907,0.10767067275996223,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0195229907256,lpips_alex,0.019522990725568328,0.22819797928408936,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0282010087939,lpips_alex,0.028201008793918493,0.20873197019292222,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0437009551398,lpips_alex,0.04370095513979407,0.18890198924443702,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0665229928654,lpips_alex,0.06652299286540406,0.17213698356271212,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.00552600064281,lpips_vgg,0.00552600064281396,0.44049098708021184,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.0204550084971,lpips_vgg,0.020455008497103307,0.3549900080388392,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.0702420160286,lpips_vgg,0.07024201602857921,0.2837480046959967,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.00664600031117,lpips_vgg,0.0066460003111659975,0.4178529757579812,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.023860004317,lpips_vgg,0.023860004317020966,0.3421790170766137,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.0793950232115,lpips_vgg,0.07939502321154987,0.28036598102937316,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.00756500099219,lpips_vgg,0.0075650009921857326,0.3221079949815291,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0102810011247,lpips_vgg,0.01028100112468266,0.3017140124643748,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0138160020847,lpips_vgg,0.013816002084698655,0.28789398739330396,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0176590071175,lpips_vgg,0.01765900711754649,0.27974699424041793,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0195230001507,lpips_vgg,0.019523000150657704,0.35156100492573084,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0282010018872,lpips_vgg,0.028201001887158142,0.32970097820209077,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0437010200839,lpips_vgg,0.04370102008390388,0.30608899669078216,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0665230170598,lpips_vgg,0.06652301705982833,0.2851280336939912,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.00123900041926,psnr,0.0012390004192584236,26.46142963370651,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.00518300170181,psnr,0.005183001701805233,30.660677189552942,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.021182998099,psnr,0.02118299809903003,34.49339013467433,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,HEVC_B,reported_bpp_0.081682960021,psnr,0.08168296002101035,37.18966960759382,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.00176900083062,psnr,0.001769000830624602,27.66760588978429,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.00707900533425,psnr,0.007079005334245347,31.554680815831375,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.0261689997247,psnr,0.02616899972466399,34.732294817169276,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,HEVC_B,reported_bpp_0.0965109605844,psnr,0.0965109605843502,37.05823408720403,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.00747100340622,psnr,0.007471003406219593,25.698581099086702,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.010495002516,psnr,0.010495002515965591,26.141167347967354,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0144559968287,psnr,0.014455996828670924,26.409076599849293,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,HEVC_B,reported_bpp_0.0187610009339,psnr,0.01876100093387037,26.540735512618163,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,PLVC,HEVC_B,reported_bpp_0.022599754321,psnr,0.022599754320972908,29.479048745682633,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,PLVC,HEVC_B,reported_bpp_0.0473558999431,psnr,0.04735589994314352,31.729354644143854,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,PLVC,HEVC_B,reported_bpp_0.0915975553463,psnr,0.09159755534631725,33.56190411900618,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.00571431408639,psnr,0.005714314086385865,26.974411415825983,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.00968935809516,psnr,0.009689358095163325,28.167817866405358,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.0136342482214,psnr,0.013634248221427446,28.995050936489676,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.0194785790978,psnr,0.019478579097788187,29.632432171229915,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,S2VC,HEVC_B,reported_bpp_0.0261960207846,psnr,0.02619602078461169,29.992733976144695,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0203370116875,psnr,0.02033701168746316,34.39115722656078,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0298219986823,psnr,0.029821998682303657,35.29897790913593,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0479719765593,psnr,0.04797197655933819,36.243042024785694,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,SEVC,HEVC_B,reported_bpp_0.0797329640513,psnr,0.07973296405125611,37.03834582809466,publication_reference,5,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.00156300026733,psnr,0.0015630002673250297,28.251041352754974,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.005525998314,psnr,0.00552599831399964,32.634948670189885,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,MCL-JCV,reported_bpp_0.0204550028782,psnr,0.020455002878203433,36.653148661164735,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.00187999963375,psnr,0.0018799996337484628,29.498358798112918,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.00664600190814,psnr,0.00664600190814278,33.43232164064513,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,MCL-JCV,reported_bpp_0.0238599914016,psnr,0.023859991401624803,36.8941268572552,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.00756499560961,psnr,0.007564995609610075,28.446034913296,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0102810037692,psnr,0.010281003769219775,28.903868360826202,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0138159997383,psnr,0.013815999738331286,29.216911857128242,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,MCL-JCV,reported_bpp_0.0176590010144,psnr,0.017659001014440245,29.375710834491322,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,PLVC,MCL-JCV,reported_bpp_0.0226157441654,psnr,0.022615744165401595,30.95972707551742,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,PLVC,MCL-JCV,reported_bpp_0.0468411772077,psnr,0.0468411772076688,33.58114321705996,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.00684167550763,psnr,0.0068416755076263535,30.21777152360419,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0108829703861,psnr,0.010882970386074543,31.46081335493132,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0148471244532,psnr,0.014847124453204203,32.110375559897506,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0209669128893,psnr,0.020966912889299576,32.79242313668473,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,S2VC,MCL-JCV,reported_bpp_0.0276067072621,psnr,0.027606707262090205,32.99798664250981,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0195229978656,psnr,0.019522997865576593,36.88902342393174,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0282009839267,psnr,0.028200983926743948,37.87008659079696,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.043701005976,psnr,0.043701005975967856,38.92208660946956,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,SEVC,MCL-JCV,reported_bpp_0.0665229325605,psnr,0.066522932560533,39.83516112306088,publication_reference,30,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.00283699945075,psnr,0.002836999450754893,33.08345018763764,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0119359977531,psnr,0.011935997753065067,36.65398398587756,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-FM,UVG,reported_bpp_0.0486330068275,psnr,0.048633006827467205,39.7224077740024,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.00411299950498,psnr,0.004112999504984803,34.03622104273629,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.0158539987298,psnr,0.015853998729831276,37.109743642990544,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DCVC-RT,UVG,reported_bpp_0.0579999841574,psnr,0.05799998415738724,39.7362854311591,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DiffVC,UVG,reported_bpp_0.0239999993419,psnr,0.023999999341853727,30.029999629911934,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,DiffVC,UVG,reported_bpp_0.0530000007904,psnr,0.05300000079043095,31.700000222528182,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.00576899963104,psnr,0.005768999631035516,28.523277474653483,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.00840799877828,psnr,0.008407998778283387,29.00912974821423,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.0119879986505,psnr,0.011987998650460498,29.30486085172005,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,GLC-Video,UVG,reported_bpp_0.0159249978418,psnr,0.015924997841843203,29.44255135610308,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,PLVC,UVG,reported_bpp_0.0187649946153,psnr,0.018764994615309036,30.94170431227872,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,PLVC,UVG,reported_bpp_0.0422163574714,psnr,0.04221635747144298,33.2333559771967,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,PLVC,UVG,reported_bpp_0.0826065487177,psnr,0.0826065487177235,35.34169399820503,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.00435242310262,psnr,0.004352423102615876,30.13067829551452,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.00793613157007,psnr,0.007936131570068776,31.408603881699616,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.012213810509,psnr,0.012213810508961377,32.047857797833814,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.0183691229726,psnr,0.018369122972639818,33.09823448512404,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,S2VC,UVG,reported_bpp_0.0250630884369,psnr,0.025063088436930933,33.52768256055874,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0126530002094,psnr,0.012653000209440957,36.751935600947164,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.0190799979174,psnr,0.019079997917441093,37.69820906505919,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.030591000451,psnr,0.030591000451010344,38.725860331241286,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,SEVC,UVG,reported_bpp_0.048315985709,psnr,0.04831598570900784,39.61058087829072,publication_reference,7,reported_original_protocol,reported_publication_bpp
+1080,VVC,HEVC_B,reported_bpp_0.0107560260724,dists,0.010756026072354392,0.14658395303226235,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0215746874738,dists,0.021574687473764783,0.12296953590742232,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0450410130907,dists,0.045041013090743785,0.10321342784653709,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.108385756944,dists,0.10838575694357931,0.08703143708436034,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.010756031753,fid,0.010756031752990012,68.32997665699723,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0215746919118,fid,0.02157469191178971,54.20000582394556,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0450409708441,fid,0.045040970844073824,37.33000445612008,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.010756027663,lpips_alex,0.010756027662971238,0.299137853449179,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0215746880556,lpips_alex,0.02157468805563872,0.24406352048353508,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0450410085466,lpips_alex,0.04504100854659782,0.19852506550209048,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.108385729476,lpips_alex,0.10838572947566835,0.16088993110207728,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0107560284013,lpips_vgg,0.010756028401299455,0.4299999922083869,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0215746999348,lpips_vgg,0.021574699934765452,0.38000001054157206,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0450410010309,lpips_vgg,0.04504100103088479,0.3019999826751457,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.108385765913,lpips_vgg,0.10838576591304155,0.19199998450847455,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.00678400883585,dists,0.006784008835845037,0.1595540218428907,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0148368839253,dists,0.01483688392526227,0.13117647190381088,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.033021916691,dists,0.033021916690987536,0.1069343654725653,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0737767717976,dists,0.07377677179758015,0.08847853154925489,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.00678401306851,fid,0.006784013068510456,78.33006429398209,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0148368798181,fid,0.014836879818086905,64.19999799845209,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0330219356871,fid,0.033021935687061944,47.329999313223595,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.00678400753665,lpips_alex,0.006784007536647621,0.26956278352539687,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0148368854328,lpips_alex,0.014836885432846624,0.22093279021357826,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0330219149781,lpips_alex,0.0330219149780933,0.18133605356630733,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0737767565932,lpips_alex,0.07377675659324126,0.15309265033953556,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.00678400967748,lpips_vgg,0.006784009677478843,0.40099997593769454,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0148368853418,lpips_vgg,0.014836885341845392,0.3499999732641049,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0330219260334,lpips_vgg,0.033021926033437676,0.2720000320830732,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0737767410069,lpips_vgg,0.07377674100685493,0.1710000026735886,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0107560288823,psnr,0.010756028882303604,32.69999928421628,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0215746853705,psnr,0.02157468537047753,34.2999988768137,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.0450410086547,psnr,0.04504100865465041,36.80000041871895,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,HEVC_B,reported_bpp_0.108385790869,psnr,0.10838579086880566,38.900001270303285,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.00678400863827,psnr,0.006784008638272324,34.399998889519395,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0148368840446,psnr,0.014836884044594888,36.10000060277031,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0330219256186,psnr,0.03302192561859701,38.300000792891375,publication_reference,,reported_original_protocol,paper_digitized
+1080,VVC,UVG,reported_bpp_0.0737767430933,psnr,0.073776743093338,40.800001495043304,publication_reference,,reported_original_protocol,paper_digitized
+1080,DCVC-UF,HEVC_B,0,psnr,0.0011079849179075982,27.048417436333704,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,0,lpips_vgg,0.0011079849179075982,0.5681000106657546,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,0,dists,0.0011079849179075982,0.2646664759765069,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,10,psnr,0.0021741758941071655,28.72112033687592,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,10,lpips_vgg,0.0021741758941071655,0.5048519171153505,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,10,dists,0.0021741758941071655,0.21627177869280179,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,21,psnr,0.004537180221458572,30.441932052307884,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,21,lpips_vgg,0.004537180221458572,0.44444893548885983,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,21,dists,0.004537180221458572,0.17738922486702602,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,31,psnr,0.008624140893470791,31.843149497120123,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,31,lpips_vgg,0.008624140893470791,0.395804105202357,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,31,dists,0.008624140893470791,0.15266086980700494,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,42,psnr,0.017017062810232915,33.17065852930743,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,42,lpips_vgg,0.017017062810232915,0.3489697953065236,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,42,dists,0.017017062810232915,0.13266843631863595,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,52,psnr,0.030897233358788342,34.13732574344015,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,52,lpips_vgg,0.030897233358788342,0.31493461209659773,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,52,dists,0.030897233358788342,0.11929527794321378,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,63,psnr,0.05601511391116202,34.86396047546813,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,63,lpips_vgg,0.05601511391116202,0.28611110920707383,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,HEVC_B,63,dists,0.05601511391116202,0.10845247084895769,native97_archive_reference,5,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,0,psnr,0.0011182186267023036,28.58635913924449,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,0,lpips_vgg,0.0011182186267023036,0.5071467471412486,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,0,dists,0.0011182186267023036,0.3151669073022074,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,10,psnr,0.002094371791608332,30.331786264792026,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,10,lpips_vgg,0.002094371791608332,0.4694644338037405,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,10,dists,0.002094371791608332,0.267332717590034,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,21,psnr,0.004211295129608417,32.18084564599805,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,21,lpips_vgg,0.004211295129608417,0.4264150286765976,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,21,dists,0.004211295129608417,0.22308930549770595,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,31,psnr,0.007858516556361632,33.72362692870107,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,31,lpips_vgg,0.007858516556361632,0.3892398334832655,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,31,dists,0.007858516556361632,0.1905772870199548,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,42,psnr,0.015232066151202749,35.24276040722157,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,42,lpips_vgg,0.015232066151202749,0.35217606384410627,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,42,dists,0.015232066151202749,0.1622817152283258,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,52,psnr,0.02674859599719995,36.40028670175171,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,52,lpips_vgg,0.02674859599719995,0.32351395125863036,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,52,dists,0.02674859599719995,0.1433970187894172,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,63,psnr,0.04778568473972254,37.32363958554113,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,63,lpips_vgg,0.04778568473972254,0.2974027834832668,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,MCL-JCV,63,dists,0.04778568473972254,0.1280650871909327,native97_archive_reference,30,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,0,psnr,0.0007867699867270313,29.848872600392006,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,0,lpips_vgg,0.0007867699867270313,0.4819108687252516,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,0,dists,0.0007867699867270313,0.2841431262592475,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,10,psnr,0.0013781046019018528,31.47308241351978,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,10,lpips_vgg,0.0013781046019018528,0.44073889400100424,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,10,dists,0.0013781046019018528,0.243131193199328,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,21,psnr,0.0026556107838324335,33.08943387118221,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,21,lpips_vgg,0.0026556107838324335,0.3990612281929879,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,21,dists,0.0026556107838324335,0.20489138763930115,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,31,psnr,0.004868412380225095,34.36136863890445,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,31,lpips_vgg,0.004868412380225095,0.361316396544377,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,31,dists,0.004868412380225095,0.17646404994385584,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,42,psnr,0.009796967899416352,35.617928428401406,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,42,lpips_vgg,0.009796967899416352,0.3231631362411593,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,42,dists,0.009796967899416352,0.15036640759734882,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,52,psnr,0.0186616802123675,36.654870841616194,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,52,lpips_vgg,0.0186616802123675,0.2912917271079052,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,52,dists,0.0186616802123675,0.13123726481128306,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,63,psnr,0.03550782741504391,37.559101955238596,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,63,lpips_vgg,0.03550782741504391,0.2634347866821502,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers
+1080,DCVC-UF,UVG,63,dists,0.03550782741504391,0.1163042528288705,native97_archive_reference,7,native1080_full1920_score96_encode97,all_actual_stream_bytes_with_headers

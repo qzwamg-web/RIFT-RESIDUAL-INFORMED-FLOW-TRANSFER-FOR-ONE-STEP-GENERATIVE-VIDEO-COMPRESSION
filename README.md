@@ -4,11 +4,9 @@
 ### Residual-Informed Flow Transfer for One-Step Generative Video Compression
 
 <p align="center">
-Qizhe Wang<sup>1*</sup> ·
-Jiaye Fu<sup>2*</sup> ·
+Qizhe Wang<sup>1</sup> ·
+Jiaye Fu<sup>2</sup> ·
 Feng Ye<sup>3</sup> ·
-Haocheng Tang<sup>1</sup> ·
-Zetian Song<sup>1</sup> ·
 Chuanmin Jia<sup>3</sup> ·
 Siwei Ma<sup>1</sup> ·
 Jiaqi Zhang<sup>1†</sup>
@@ -20,7 +18,7 @@ Jiaqi Zhang<sup>1†</sup>
 <sup>3</sup> Wangxuan Institute of Computer Technology, Peking University
 </p>
 
-<p align="center"><sub>* Equal contribution. † Corresponding author.</sub></p>
+<p align="center"><sub>† Corresponding author.</sub></p>
 
 **Learned latent compression · residual-informed restoration · one DiT forward per GOP**
 
@@ -37,32 +35,25 @@ Jiaqi Zhang<sup>1†</sup>
 
 </div>
 
-![RIFT qualitative teaser](assets/teaser.png)
+[**Paper figures, visual comparisons and video**](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/)
 
 ## Overview
 
-RIFT combines an entropy-coded latent video representation with a pretrained video flow model. Decoder-visible compression information conditions a **single whole-GOP DiT forward**. Residual strength, direction and gain modules produce a correction to the decoded latent before VAE reconstruction.
+RIFT transfers a pretrained video flow prior to residuals produced by actual coding. Visually similar decoded latents across QPs can require differently oriented corrections. RIFT uses decoder-visible evidence to form a spatiotemporal restoration proposal in one DiT evaluation per GOP.
 
-This repository provides the research implementation of RIFT, including latent entropy coding, one-step restoration, training, evaluation and interactive visual comparisons.
-
-- **One-step restoration:** one pretrained Wan DiT call per latent GOP, without random-noise sampling or iterative denoising.
-- **Residual-informed transfer:** codec/QP information, full-band residual strength and direction/gain adaptation.
-- **Actual latent coding:** learned I/P transforms, regional quantization and rANS payload accounting.
-- **Shared restoration pipeline:** training and inference use the same restoration code and conditioning adapters.
+- A QP lookup supplies the flow timestep. A rate token and pooled latent tokens supply the cross-attention context.
+- Temporal reliability biases self-attention. Local latent modulation enters before patch embedding.
+- The DiT supplies the initial direction and magnitude. The Residual Geometry Inducer uses multi-scale error and local full-band RMS estimates to refine the direction and calibrate the gain before frozen VAE reconstruction.
 
 ![RIFT framework](assets/framework.png)
 
-The final latent has the form
+<details><summary>RGI components</summary>
 
-$$\hat z = z_q + a\,d,$$
+![RGI component structure](assets/rgi-components.png)
 
-where $z_q$ is the decoded codec latent, $d$ is the adapted channel direction, and $a$ is the calibrated update magnitude.
+</details>
 
-| Codec QP | 0 | 16 | 39 | 63 |
-|---|---:|---:|---:|---:|
-| Wan time | 520 | 640 | 800 | 960 |
-
-[Framework details](docs/FRAMEWORK.md) · [Quantization](docs/CODEC_QUANTIZATION.md)
+[Architecture and conditioning paths](docs/FRAMEWORK.md) · [Regional quantization](docs/CODEC_QUANTIZATION.md)
 
 ## Interactive comparisons
 
@@ -110,44 +101,24 @@ The original sequence-bpp and displayed-frame LPIPS labels are retained. Each me
 
 ## Revised results
 
-[Open the revised results gallery](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/) for 12 visual comparison sheets, the 10-sequence 1080p video, and all four updated rate–quality plots.
+[Paper figures and comparison video](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/) · [Rate–distortion plots](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#rd) · [Eight-method comparisons](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#stills)
 
-[![BQTerrace comparison with VVC, DCVC-UF and generative codecs](docs/rebuttal/media/qualitative/01-bqterrace.jpg)](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#stills)
+[![Current 1080p perceptual rate–distortion plots](docs/rebuttal/media/rd-perceptual-1080p.png)](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#rd)
 
 ## Benchmarks
 
-![Revised 1080p perceptual rate–distortion curves](docs/rebuttal/media/rd-perceptual-1080p.png)
+The QP63 rows below come from the 1080p and resized-source 720p curves in the current manuscript. [Benchmark data and provenance](docs/benchmarks/README.md) · [Evaluation protocols](docs/TESTING.md)
 
-The revised 1080p figure includes VVC, DCVC-UF, GVC-RT, GVC1D, and YoDA. See the [revised results](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#rd) for the corresponding PSNR and temporal curves and the corrected 720p comparison.
-
-[Benchmark data and evaluation protocol](docs/benchmarks/README.md).
-
-These **QP63** rows come from the released [dataset metrics CSV](docs/benchmarks/DATASET_METRICS.csv).
-
-| Resolution | Dataset | Videos | Payload bpp | PSNR ↑ | LPIPS-VGG ↓ | DISTS ↓ | Patch FID ↓ |
+| Resolution | Dataset | Videos | bpp | PSNR ↑ | LPIPS-VGG ↓ | DISTS ↓ | Patch FID ↓ |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1080p | HEVC-B | 5 | 0.006201 | 26.1360 | 0.3042 | 0.0725 | 26.9219 |
-| 1080p | UVG | 7 | 0.005290 | 28.9444 | 0.2734 | 0.0792 | 25.9373 |
-| 1080p | MCL-JCV | 30 | 0.005376 | 28.0211 | 0.2946 | 0.0932 | 15.2820 |
-| 720p | HEVC-B | 5 | 0.006745 | 25.6649 | 0.3039 | 0.0783 | 36.5654 |
-| 720p | UVG | 7 | 0.005369 | 28.8629 | 0.2765 | 0.0867 | 35.2644 |
-| 720p | MCL-JCV | 30 | 0.005886 | 27.3766 | 0.3048 | 0.1024 | 22.6745 |
+| 1080p | HEVC-B | 5 | 0.006247 | 26.1360 | 0.3042 | 0.0725 | 26.9219 |
+| 1080p | UVG | 7 | 0.005329 | 28.9444 | 0.2734 | 0.0792 | 25.9373 |
+| 1080p | MCL-JCV | 30 | 0.005415 | 28.0211 | 0.2946 | 0.0932 | 15.2820 |
+| 720p | HEVC-B | 5 | 0.007078 | 25.4002 | 0.2714 | 0.0702 | 34.2786 |
+| 720p | UVG | 7 | 0.005981 | 27.9999 | 0.2492 | 0.0766 | 29.2159 |
+| 720p | MCL-JCV | 30 | 0.006243 | 27.3362 | 0.2672 | 0.0875 | 19.7422 |
 
-The CSV contains **24 dataset/resolution/QP aggregates** covering **336 video/resolution/QP cases** across 42 videos.
-
-<details>
-<summary><strong>Evaluation protocol</strong></summary>
-
-- HEVC-B: 5 videos; UVG: 7; MCL-JCV: 30; four QPs and 720p/1080p.
-- Encode and score the first **96 genuine frames** in GOPs **25/25/25/21**; no repeated tail frames.
-- 1080p: reflect-pad to 1920×1088 for coding, crop to 1920×1080 for scoring.
-- 720p: center-crop original sources to 1280×736 for coding, then to 1280×720 for scoring; no resizing.
-- Rate: actual rANS payload bits / (coded frames × coded-canvas pixels); container/header bytes are excluded.
-- Float-domain spatial metrics and dataset-pooled dual-grid 256-patch FID.
-
-See the [evaluation specification](docs/TESTING.md) for input geometry, rate accounting and metric aggregation.
-
-</details>
+The spatial 1080p curves use native-resolution scoring. The 720p curves use bicubic antialias resizing of the source. The 1080p temporal comparison uses all 95 adjacent frame pairs in the common 1888×1080 view, including GOP boundaries.
 
 ## Quick start
 
@@ -246,7 +217,7 @@ If you find this work useful, please cite:
 ```bibtex
 @misc{wang2026rift,
   title = {RIFT: Residual-Informed Flow Transfer for One-Step Generative Video Compression},
-  author = {Qizhe Wang and Jiaye Fu and Feng Ye and Haocheng Tang and Zetian Song and Chuanmin Jia and Siwei Ma and Jiaqi Zhang},
+  author = {Qizhe Wang and Jiaye Fu and Feng Ye and Chuanmin Jia and Siwei Ma and Jiaqi Zhang},
   year = {2026},
   note = {Preprint},
   url = {https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION}

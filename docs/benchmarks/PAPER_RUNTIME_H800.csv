@@ -1,0 +1,6 @@
+method,rate_points,encoding_ms_frame,decoding_ms_frame,total_ms_frame,overall_fps,timing_kind,geometry,precision
+gvcrt,"0,9",9.787342947674915,20.800989072692268,30.588332020367183,32.69220431287825,separate encoder/decoder; serial total,native1080,FP16; entropy update FP32
+yoda,"8,4",1770.5623835984927,1155.949033505749,2926.5114171042414,0.3417037754082954,separate encoder/decoder; serial total,native1080,FP32
+glc,"0,63",,,243.8996758040351,4.100046450260415,complete entropy-estimation forward; no independent decoder timing,"native1080,pad_bottom8_replicate",FP32
+gvc1d,"0,7",,,484.8711699790632,2.062403504096109,complete entropy-estimation forward; no independent decoder timing,native1920x1080; right/bottom replicate pad2048x1280; unpad output,FP16 P/input; FP32 I
+rift,"0,63",46.043456988021106,174.59485238456787,220.638309372589,4.532304488933122,separate encoder/decoder; serial total,"native1080, pad1088",preserved C512 runtime

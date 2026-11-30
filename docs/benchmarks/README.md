@@ -1,11 +1,32 @@
 # Benchmark data
 
+## Current paper figures
+
+| File | Measurements |
+|---|---|
+| [PAPER_RD_1080.csv](PAPER_RD_1080.csv) | Native 1080p spatial points, with method and rate provenance |
+| [PAPER_GNVC_VD.csv](PAPER_GNVC_VD.csv) | Supplied GNVC-VD points at 1080p |
+| [PAPER_YODA_FID.csv](PAPER_YODA_FID.csv) | YoDA FID points digitized from the authors' Fig. 6 at 1080p |
+| [PAPER_RD_720_RESIZED.csv](PAPER_RD_720_RESIZED.csv) | Bicubic-antialiased 1280×720 measurements |
+| [PAPER_RUNTIME_H800.csv](PAPER_RUNTIME_H800.csv) | H800 timing for the 96-frame BQTerrace workload and timing type |
+| [PAPER_RIFT_DECODER_BREAKDOWN.csv](PAPER_RIFT_DECODER_BREAKDOWN.csv) | RIFT decoding components by QP |
+| [PAPER_QUALITATIVE_POINTS.csv](PAPER_QUALITATIVE_POINTS.csv) | Eight-method comparison rates, crop protocol and perceptual metrics |
+| [PAPER_RGI_PARAMETERS.csv](PAPER_RGI_PARAMETERS.csv) | Restoration head parameter counts and checkpoint checksum |
+
+VVC rate–distortion curves are published points. The VTM-17.0 images in
+the eight-method gallery are local runs. The YoDA FID sampling protocol is
+unspecified by its source, which is marked with a dagger on the main plot.
+RIFT temporal comparisons use the shared 1888×1080 view and include GOP
+boundaries. [Figure and video provenance](../rebuttal/ASSETS.json).
+
+## Historical release tables
+
 [DATASET_METRICS.csv](DATASET_METRICS.csv) contains 24 dataset/resolution/QP
 aggregates for HEVC-B, UVG and MCL-JCV at 720p and 1080p. The evaluation covers
 42 videos, four QPs and 336 video/resolution/QP cases.
 The [evaluation specification](../TESTING.md) defines geometry, metrics and rate.
 
-## Rate-distortion figure
+### Historical rate–distortion figure
 
 The red solid curves in `assets/rd_perceptual_1080p.png` are RIFT measurements.
 Dashed 1080p baseline curves are digitized published figure data, including GLC

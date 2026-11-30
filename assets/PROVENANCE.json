@@ -47,24 +47,11 @@
     {
       "path": "assets/framework.png",
       "content": "architecture",
-      "bytes": 821793,
-      "sha256": "e96c61470cda1353016ad14c0af6e7a10903d1a7bda5170e96d35b67812d7773",
-      "source": {
-        "document": "RIFT.pdf",
-        "document_sha256": "8e87fdde465696dff3b5d6852f5a153dde95aacf24007b7644292cfe0ac6329e",
-        "page": 4,
-        "figure": 2,
-        "crop_pdf_points": [
-          107.0,
-          81.5,
-          505.0,
-          294.5
-        ],
-        "render_dpi": 600,
-        "render_method": "PyMuPDF RGB rendering of the original PDF figure; no redrawing or relabeling",
-        "width": 3318,
-        "height": 1776
-      }
+      "source": "Revised RIFT manuscript figure RIFT_backbone.pdf",
+      "figure": "Fig. 1",
+      "source_sha256": "797d972b3edae0b069e212ea7ddfb874bbaa9afee47de7b65a84c5b1fcf6b079",
+      "sha256": "8ea4943584e7806855084f9eaca3561ced6f124e21108841e1cd2a129c4f13e8",
+      "bytes": 214082
     },
     {
       "path": "docs/benchmarks/DATASET_METRICS.csv",
@@ -77,6 +64,15 @@
       "content": "plotted_points",
       "bytes": 109956,
       "sha256": "cd921d7f39304d5cfaa2be81f502a0d859b56972dfd57b0be6ce543af40648b1"
+    },
+    {
+      "path": "assets/rgi-components.png",
+      "content": "RGI components",
+      "source": "Revised RIFT manuscript figure RIFT_light_components.pdf",
+      "figure": "Fig. 2",
+      "source_sha256": "446a115297e78e4014a9da5edeafbaadc207e4ad4f076b235b9bac92e5162887",
+      "sha256": "5e6e7384252e87602f03f5c003352d767e2043fd3e58fbddd30ee5792bdb5259",
+      "bytes": 141070
     }
   ]
 }

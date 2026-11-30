@@ -1,31 +1,31 @@
 {
   "media/rd-perceptual-1080p.png": {
-    "source": "RIFT_rebuttal.pdf",
-    "figure": 3,
-    "page": 7,
-    "bytes": 322644,
-    "sha256": "f14ab3adfc9b5f4e712f89531251261e2696f6c48a7c32b872ab456a47ae9442"
+    "source": "Revised RIFT manuscript figure RIFT_1080p_perceptual_tip.pdf",
+    "figure": "Fig. 3",
+    "source_sha256": "b633cc1d5cbc2913619d05d7c90eede77bd4311fc627c55868cc6724c39c9e53",
+    "sha256": "61ad7210b1532cf8fd9089be0e805095bbbdf291020b6f699eea2d005a0ca8c1",
+    "bytes": 345977
   },
   "media/rd-720p.png": {
-    "source": "RIFT_rebuttal.pdf",
-    "figure": 8,
-    "page": 18,
-    "bytes": 260278,
-    "sha256": "f8eb03b8baeb74245017cddf57bab87b4b2bbacbdfe8233097325f6706cca988"
+    "source": "Revised RIFT manuscript figure RIFT_720P_allmetrics.pdf",
+    "figure": "Fig. 8",
+    "source_sha256": "7e1b38f2d4eaf84098a640e93551c33d1284bbb74c32cc9a8abca33ec396076e",
+    "sha256": "20a5c24a75080a3637743688617c37f8940fd3d114aed7c379581267ea84c995",
+    "bytes": 276843
   },
   "media/rd-psnr-1080p.png": {
-    "source": "RIFT_rebuttal.pdf",
-    "figure": 9,
-    "page": 18,
-    "bytes": 113909,
-    "sha256": "52b0697db47d93acaf74166411413019b4ec0e5f8a477d627ef502d4c459bd28"
+    "source": "Revised RIFT manuscript figure RIFT_1080p_psnr_tip.pdf",
+    "figure": "Fig. 7",
+    "source_sha256": "7fa164cc945804941ed0c96ec569d843e47c2ca13fbdbaccb5e03be2a7e2597b",
+    "sha256": "1a41fa8845624220c0856049612bed717fcd9b951987a5f5e64376ffc4d8f779",
+    "bytes": 120299
   },
   "media/rd-temporal-1080p.png": {
-    "source": "RIFT_rebuttal.pdf",
-    "figure": 13,
-    "page": 22,
-    "bytes": 141439,
-    "sha256": "38fadb248966207fcba2c8aa0c5c509897ab7eba0087d7278c593b55b9cc308f"
+    "source": "Revised RIFT manuscript figure Ewarp_FloLPIPS_Performance.pdf",
+    "figure": "Fig. 9",
+    "source_sha256": "28b4361f26f0aeab5615a9a1f3e767026bf60b2f10f3a5a224c226c13b811f01",
+    "sha256": "280dcb1aad3ac87d1e19dc76b4b2ae2cbc4eb25fecac9d159d10dd65d6f86373",
+    "bytes": 151879
   },
   "media/qualitative/01-bqterrace.jpg": {
     "source": "RIFT_8methods_12seq_JPG_200dpi.zip",
@@ -104,5 +104,68 @@
     "member": "RIFT.mp4",
     "bytes": 74060829,
     "sha256": "3c35db2442fcd1c83e5d115bcf594d94a7853cbb6ccf002964709cce2dc1a755"
+  },
+  "media/parkscene-temporal.png": {
+    "source": "Revised RIFT manuscript figure temporal/ParkScene_temporal_main.pdf",
+    "figure": "Fig. 10",
+    "source_sha256": "310780325d3a9f86ca6f939b36b0bfc4d259b757f611b2893629940957900512",
+    "sha256": "3984dbf488ccb0a1874dbb51505b01127a831cdc7c6d831c12b94c3fb4cd7cc1",
+    "bytes": 2352886
+  },
+  "media/yachtride-temporal.png": {
+    "source": "Revised RIFT manuscript figure temporal/RIFT_Temporal_Detail_Focus.pdf",
+    "figure": "Fig. 11",
+    "source_sha256": "6ac2242f7c65303fecbc91f29f4830e4cdb3f6bde8a1b1606293689c08418b65",
+    "sha256": "38e6d28fc2972d73d75b185c4fbf90d80904bca9b89029e20921abd63cdcd78e",
+    "bytes": 1797219
+  },
+  "media/residual-distributions.png": {
+    "source": "Revised RIFT manuscript figure Appendix-A1.pdf",
+    "figure": "Fig. 12",
+    "source_sha256": "730b24d2a791bb1e12e354325629cdb331a20be01c8e64ad355e65185fba7e44",
+    "sha256": "4cef89f359f62742c99ca26599d5a750cda5668c8f20127abeaa6be3a2eeb7fe",
+    "bytes": 186228
+  },
+  "media/residual-geometry.png": {
+    "source": "Revised RIFT manuscript figure Appendix-A2.pdf",
+    "figure": "Fig. 13",
+    "source_sha256": "6ffdf177c04540f7bcef5acbbaed19307eb5d6110c4b0db7f9945637f00723ab",
+    "sha256": "efd8b73e9e167d26330b9e027ba5c9dff0ff8bcf288aa41ab93e6f7a8399bc6f",
+    "bytes": 189727
+  },
+  "media/rd-perceptual-1080p-full.png": {
+    "source": "Revised RIFT manuscript figure RIFT_1080p_perceptual_full.pdf",
+    "figure": "Fig. 14",
+    "source_sha256": "ecb2b419b9fbc75f43fc64a375e621706665e26342060f8035c12497b6276e36",
+    "sha256": "09004bd0e6f3e92fcfa2b91f98616e0f52f60c611d4d29805247caf8bef4ae8c",
+    "bytes": 328551
+  },
+  "media/ablation.png": {
+    "source": "Revised RIFT manuscript figure RIFT_Ablation_Supplement.pdf",
+    "figure": "Fig. 15",
+    "source_sha256": "0e4bd4f780b9fb6b2c6f046702690d25a5dce02de5d2a6c1e58e7ad58627dae1",
+    "sha256": "daac019f9241cab7825aa5047329934f1d71fa4ff2cde0e7cb0d93453e635235",
+    "bytes": 1815969
+  },
+  "media/codec-only.png": {
+    "source": "Revised RIFT manuscript figure RIFT_Codec_Only_Supplement.pdf",
+    "figure": "Fig. 16",
+    "source_sha256": "ffe92621270d92b4681d1349d45fc3cb9a082ce7baf8bf5511d6debe95f7ccc7",
+    "sha256": "f907d752e6a4b53e0e6bb4faa8ce0b22b47bec1905a95cc35001c254ab7297d2",
+    "bytes": 3675382
+  },
+  "media/framework.png": {
+    "source": "Revised RIFT manuscript figure RIFT_backbone.pdf",
+    "figure": "Fig. 1",
+    "source_sha256": "797d972b3edae0b069e212ea7ddfb874bbaa9afee47de7b65a84c5b1fcf6b079",
+    "sha256": "8ea4943584e7806855084f9eaca3561ced6f124e21108841e1cd2a129c4f13e8",
+    "bytes": 214082
+  },
+  "media/rgi-components.png": {
+    "source": "Revised RIFT manuscript figure RIFT_light_components.pdf",
+    "figure": "Fig. 2",
+    "source_sha256": "446a115297e78e4014a9da5edeafbaadc207e4ad4f076b235b9bac92e5162887",
+    "sha256": "5e6e7384252e87602f03f5c003352d767e2043fd3e58fbddd30ee5792bdb5259",
+    "bytes": 141070
   }
 }

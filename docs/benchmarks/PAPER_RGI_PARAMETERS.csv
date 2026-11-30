@@ -1,0 +1,7 @@
+head,parameters,tensor_count,weight_prefixes,other_learned_tensors,source_under_raqvc_training,checkpoint_sha256
+Multi-scale estimation,858916,32,base.legacy.error. base.legacy.scale_residual.,,base_heads.py; multiscale_error.py,78a84e4947ba3e8dfccb2bcf13556c3898b9d7695b73a93d0196272dcfd1a59b
+Full-band RMS,203658,19,strength.strength_context. strength.strength_ip.,strength.log_calibration,residual_heads.py,78a84e4947ba3e8dfccb2bcf13556c3898b9d7695b73a93d0196272dcfd1a59b
+Base direction,173152,8,base.legacy.direction_shared. base.legacy.direction_i. base.legacy.direction_p.,,base_heads.py,78a84e4947ba3e8dfccb2bcf13556c3898b9d7695b73a93d0196272dcfd1a59b
+Base gain,201286,13,base.legacy.gain_body. base.legacy.gain_residual. base.gain_local.,base.gain_global,base_heads.py; base_restoration.py,78a84e4947ba3e8dfccb2bcf13556c3898b9d7695b73a93d0196272dcfd1a59b
+Output angular,209826,19,direction.direction_context. direction.direction_ip.,direction_gate,residual_heads.py; restoration.py,78a84e4947ba3e8dfccb2bcf13556c3898b9d7695b73a93d0196272dcfd1a59b
+Output magnitude,40321,6,extra_gain.,,restoration.py,78a84e4947ba3e8dfccb2bcf13556c3898b9d7695b73a93d0196272dcfd1a59b

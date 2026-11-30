@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RIFT — Revised experiments</title>
+  <title>RIFT — Paper figures and comparisons</title>
   <style>
     :root { font: 17px/1.55 system-ui, sans-serif; color: #162035; background: #f6f8fb; }
     body { margin: 0; }
@@ -27,35 +27,67 @@
     <nav aria-label="Project links">
       <a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION">RIFT repository</a>
       <a href="../comparisons/">Original interactive gallery</a>
+      <a href="#method">Architecture</a>
       <a href="#rd">Rate–distortion</a>
       <a href="#video">Video</a>
       <a href="#stills">Visual comparisons</a>
     </nav>
-    <h1>RIFT revised experiments</h1>
-    <p>Expanded codec comparisons from the revised RIFT manuscript and rebuttal supplement on HEVC-B, UVG, and MCL-JCV.</p>
+    <h1>RIFT</h1>
+    <p>Residual-Informed Flow Transfer for One-Step Generative Video Compression</p>
+    <p>Qizhe Wang · Jiaye Fu · Feng Ye · Chuanmin Jia · Siwei Ma · Jiaqi Zhang</p>
+    <section id="method">
+      <h2>Architecture</h2>
+      <p>Decoder-visible evidence conditions one DiT evaluation per GOP. The DiT forms the restoration proposal, and RGI refines its direction and calibrates its gain.</p>
+      <div class="curves">
+        <figure>
+          <a href="media/framework.png"><img src="media/framework.png" alt="RIFT latent codec, DiT conditioning and RGI architecture"></a>
+          <figcaption>Fig. 1 · RIFT architecture and decoder conditioning.</figcaption>
+        </figure>
+        <figure>
+          <a href="media/rgi-components.png"><img src="media/rgi-components.png" loading="lazy" alt="Four panels of RGI estimator, gain and direction-restoration heads"></a>
+          <figcaption>Fig. 2 · Multi-scale error, full-band RMS, base update and output modulation.</figcaption>
+        </figure>
+      </div>
+    </section>
     <section id="rd">
       <h2>Rate–distortion and temporal quality</h2>
       <div class="curves">
         <figure>
           <h3>1080p perceptual quality</h3>
           <a href="media/rd-perceptual-1080p.png"><img src="media/rd-perceptual-1080p.png" alt="1080p LPIPS-VGG, LPIPS-Alex, DISTS and Patch FID versus bitrate across three datasets"></a>
-          <figcaption>Figure 3 in the revised manuscript.</figcaption>
+          <figcaption>Fig. 3 · 1080p HEVC-B, UVG and MCL-JCV. The dagger on YoDA marks FID digitized from its paper. <a href="media/rd-perceptual-1080p-full.png">Full vertical ranges</a></figcaption>
         </figure>
         <figure>
           <h3>1080p PSNR</h3>
           <a href="media/rd-psnr-1080p.png"><img src="media/rd-psnr-1080p.png" loading="lazy" alt="1080p PSNR versus bitrate across three datasets"></a>
-          <figcaption>Figure 9 in the revised manuscript.</figcaption>
+          <figcaption>Fig. 7 · Native 1080p PSNR.</figcaption>
         </figure>
         <figure>
           <h3>720p rate–distortion</h3>
           <a href="media/rd-720p.png"><img src="media/rd-720p.png" loading="lazy" alt="720p PSNR, LPIPS-VGG, DISTS and Patch FID versus bitrate across three datasets"></a>
-          <figcaption>Figure 8 covers DCVC-RT, DCVC-FM, GLC-Video, GVC-RT, and RIFT.</figcaption>
+          <figcaption>Fig. 8 · 720p rate–distortion on bicubic-antialiased resized sources.</figcaption>
         </figure>
         <figure>
           <h3>1080p temporal quality</h3>
           <a href="media/rd-temporal-1080p.png"><img src="media/rd-temporal-1080p.png" loading="lazy" alt="1080p Ewarp and FloLPIPS versus bitrate across three datasets"></a>
-          <figcaption>Figure 13 uses 95 adjacent pairs per 96-frame sequence, including GOP boundaries, within a shared 1888 × 1080 view. GLC-Video and GVC1D use entropy-estimated rates for this temporal comparison.</figcaption>
+          <figcaption>Fig. 9 · 95 adjacent pairs per sequence in the shared 1888 × 1080 view, including GOP boundaries. GLC-Video and GVC1D use entropy-estimated rates here.</figcaption>
         </figure>
+      </div>
+    </section>
+    <section id="temporal-stills">
+      <h2>Temporal detail</h2>
+      <div class="curves">
+        <figure><a href="media/parkscene-temporal.png"><img src="media/parkscene-temporal.png" loading="lazy" alt="Five adjacent ParkScene frames across methods"></a><figcaption>Fig. 10 · ParkScene.</figcaption></figure>
+        <figure><a href="media/yachtride-temporal.png"><img src="media/yachtride-temporal.png" loading="lazy" alt="YachtRide passenger hand detail across six sampled frames"></a><figcaption>Fig. 11 · YachtRide passenger hand.</figcaption></figure>
+      </div>
+    </section>
+    <section id="diagnostics">
+      <h2>Residual diagnostics and ablations</h2>
+      <div class="curves">
+        <figure><a href="media/residual-distributions.png"><img src="media/residual-distributions.png" loading="lazy" alt="Residual marginal distributions and KS distances"></a><figcaption>Fig. 12 · Marginal fits use 32 windows per crop size.</figcaption></figure>
+        <figure><a href="media/residual-geometry.png"><img src="media/residual-geometry.png" loading="lazy" alt="Cross-QP cosine matrices and angle distributions"></a><figcaption>Fig. 13 · Cross-QP geometry uses 512 windows per crop size.</figcaption></figure>
+        <figure><a href="media/ablation.png"><img src="media/ablation.png" loading="lazy" alt="Matched-bitstream interventions and a separately trained latent-only variant"></a><figcaption>Fig. 15 · The latent-only model uses its own bitstream.</figcaption></figure>
+        <figure><a href="media/codec-only.png"><img src="media/codec-only.png" loading="lazy" alt="Direct VAE decoding and full RIFT on the same bitstream"></a><figcaption>Fig. 16 · Direct VAE decoding and full RIFT at QP 63.</figcaption></figure>
       </div>
     </section>
     <section id="video">
