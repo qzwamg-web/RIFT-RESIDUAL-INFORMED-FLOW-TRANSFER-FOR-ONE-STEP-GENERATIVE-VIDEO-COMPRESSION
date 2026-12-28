@@ -1,2 +1,72 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="refresh" content="0; url=comparisons/"><title>RIFT comparisons</title><script>location.replace('comparisons/' + location.search + location.hash);</script></head><body><a href="comparisons/">Open RIFT interactive comparisons</a></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RIFT — One-Step Generative Video Compression</title>
+<meta name="description" content="Explore RIFT from Peking University. Compare reconstructed frames, watch video results and inspect measured coding rates across 42 sequences.">
+<meta property="og:image" content="https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/comparisons/media/bosphorus/rift.webp">
+<link rel="stylesheet" href="project/site.css">
+<link rel="icon" href="project/mark.svg">
+<script defer src="project/home.js"></script>
+</head>
+<body>
+<header><nav class="wrap"><a class="logo" href="#top"><img src="project/mark.svg" width="34" alt="">RIFT</a>
+<div class="links"><a href="#method">Method</a><a href="#video">Video</a><a href="#results">Results</a><a href="#resources">Resources</a><a href="#cite">Citation</a></div>
+<a class="git" href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION">GitHub ↗</a></nav></header>
+<main id="top">
+<div class="hero wrap">
+<div class="intro">
+<div class="eyebrow">Peking University &nbsp; / &nbsp; Video compression</div>
+<h1>RIFT</h1>
+<h2>Residual-Informed Flow Transfer for One-Step Generative Video Compression</h2>
+<p class="authors">Qizhe Wang, Jiaye Fu, Feng Ye,<br> Chuanmin Jia, Siwei Ma, Jiaqi Zhang<sup>†</sup></p>
+<small>† Corresponding author</small>
+<div class="actions"><a class="primary" href="https://arxiv.org/abs/2611.01791">arXiv preprint ↗</a><a href="#video"><span aria-hidden="true">▷</span> Watch video</a></div>
+</div>
+<div class="viewer">
+<div class="frame" title="Drag to compare reconstructions">
+<img id="right" src="comparisons/media/bosphorus/rift.webp" alt="RIFT reconstruction of Bosphorus" fetchpriority="high">
+<img id="left" src="comparisons/media/bosphorus/glc.webp" alt="GLC reconstruction of Bosphorus" fetchpriority="high">
+<b id="before">GLC</b><b>RIFT</b>
+<div class="divider"><i>‹ &nbsp;›</i></div>
+<input id="split" type="range" min="0" max="100" value="48" aria-label="Comparison divider">
+</div>
+<div class="controls"><strong id="scene" aria-live="polite">Bosphorus</strong><span id="info">UVG · Frame 66</span><a href="comparisons/#bosphorus" id="full">Inspect crops ↗</a></div>
+<div class="thumbs" aria-label="Scenes"><button data-id="bosphorus" aria-label="Bosphorus" aria-pressed="true"><img src="comparisons/media/bosphorus/thumb.webp" alt=""><span>Bosphorus</span></button><button data-id="mcl12" aria-label="City skyline" aria-pressed="false"><img src="comparisons/media/mcl12/thumb.webp" alt=""><span>City skyline</span></button><button data-id="mcl03" aria-label="Gilded interior" aria-pressed="false"><img src="comparisons/media/mcl03/thumb.webp" alt=""><span>Gilded interior</span></button><button data-id="bqterrace" aria-label="BQTerrace" aria-pressed="false"><img src="comparisons/media/bqterrace/thumb.webp" alt=""><span>BQTerrace</span></button></div>
+<div class="rates"><select id="mode" aria-label="Left image"><option value="glc">GLC</option><option value="original">Original</option></select><span id="rate">0.00525 bpp estimated</span><strong id="payload">RIFT · 0.00523 bpp payload</strong></div>
+</div></div>
+<section id="method"><div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">01 &nbsp; / &nbsp; Method</div><h2>Direction and gain</h2></div>
+<p>Compression can preserve a scene while changing the direction of the residual needed to restore it. A video DiT predicts a correction from the decoded content and coding statistics. The Residual Geometry Inducer (RGI) then refines its direction and gain at each latent position.</p></div>
+<div class="switch" id="arch"><button aria-pressed="true" data-file="project/figure1.png">Full architecture</button><button aria-pressed="false" data-file="project/figure2.png">RGI modules</button><button aria-pressed="false" data-file="rebuttal/media/residual-geometry.png">Residual geometry</button></div>
+<a class="diagram" href="project/figure1.png"><img loading="lazy" src="project/figure1.png" alt="RIFT codec, decoder conditioning and restoration paths"></a>
+<div class="foot"><a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/blob/main/docs/FRAMEWORK.md">Architecture notes ↗</a><a href="rebuttal/#diagnostics">Ablations &amp; diagnostics ↗</a></div>
+</div></section>
+<section id="video"><div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">02 &nbsp; / &nbsp; Motion</div><h2>Detail across frames</h2></div><p>Follow the same moving regions across ten sequences. Each clip pairs a full view with two aligned crops to show how texture and edges change over time.</p></div>
+<video playsinline controls preload="none" poster="rebuttal/media/video-poster.jpg" aria-label="Ten video comparisons" src="rebuttal/media/rift-10-sequences.mp4"></video>
+<div class="foot"><a href="rebuttal/#temporal-stills">Temporal error maps ↗</a><a download href="rebuttal/media/rift-10-sequences.mp4">Download MP4 · 74 MB ↓</a></div>
+</div></section>
+<section id="results"><div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">03 &nbsp; / &nbsp; Benchmarks</div><h2>Rate and quality</h2></div><p>We evaluate 96 frames from each of 42 sequences at native 1080p. Select a dataset to inspect RIFT at four operating points. Rates count the rANS payload per displayed pixel. Lower LPIPS and DISTS indicate better perceptual quality.</p></div>
+<div class="switch" id="datasets"><button aria-pressed="true">HEVC-B</button><button aria-pressed="false">UVG</button><button aria-pressed="false">MCL-JCV</button></div>
+<div id="tables"><table aria-label="RIFT on HEVC-B" ><thead><tr><th>QP</th><th>Bits / pixel</th><th>PSNR ↑ (dB)</th><th>LPIPS-VGG ↓</th><th>LPIPS-Alex ↓</th><th>DISTS ↓</th></tr></thead><tbody><tr><td>0</td><td>0.01955</td><td>28.60</td><td>0.2259</td><td>0.1095</td><td>0.0469</td></tr><tr><td>16</td><td>0.01271</td><td>27.75</td><td>0.2500</td><td>0.1261</td><td>0.0542</td></tr><tr><td>39</td><td>0.00989</td><td>27.21</td><td>0.2657</td><td>0.1382</td><td>0.0586</td></tr><tr><td>63</td><td>0.00625</td><td>26.14</td><td>0.3042</td><td>0.1689</td><td>0.0725</td></tr></tbody></table><table aria-label="RIFT on UVG" hidden><thead><tr><th>QP</th><th>Bits / pixel</th><th>PSNR ↑ (dB)</th><th>LPIPS-VGG ↓</th><th>LPIPS-Alex ↓</th><th>DISTS ↓</th></tr></thead><tbody><tr><td>0</td><td>0.01670</td><td>31.63</td><td>0.2012</td><td>0.0947</td><td>0.0476</td></tr><tr><td>16</td><td>0.01065</td><td>30.77</td><td>0.2244</td><td>0.1116</td><td>0.0587</td></tr><tr><td>39</td><td>0.00836</td><td>30.19</td><td>0.2406</td><td>0.1255</td><td>0.0653</td></tr><tr><td>63</td><td>0.00533</td><td>28.94</td><td>0.2734</td><td>0.1437</td><td>0.0792</td></tr></tbody></table><table aria-label="RIFT on MCL-JCV" hidden><thead><tr><th>QP</th><th>Bits / pixel</th><th>PSNR ↑ (dB)</th><th>LPIPS-VGG ↓</th><th>LPIPS-Alex ↓</th><th>DISTS ↓</th></tr></thead><tbody><tr><td>0</td><td>0.01719</td><td>30.65</td><td>0.2205</td><td>0.0985</td><td>0.0581</td></tr><tr><td>16</td><td>0.01086</td><td>29.74</td><td>0.2450</td><td>0.1160</td><td>0.0689</td></tr><tr><td>39</td><td>0.00850</td><td>29.20</td><td>0.2597</td><td>0.1280</td><td>0.0756</td></tr><tr><td>63</td><td>0.00542</td><td>28.02</td><td>0.2946</td><td>0.1564</td><td>0.0932</td></tr></tbody></table></div>
+<div class="foot"><a href="benchmarks/PAPER_RD_1080.csv" download>1080p measurements ↓</a><a href="rebuttal/#rd">All rate–distortion curves ↗</a></div>
+<div class="bench"><a href="rebuttal/#stills"><img loading="lazy" src="rebuttal/media/qualitative/11-shakendry.jpg" alt="Eight-method comparison with identical crops">12 scenes · 8 methods ↗</a><a href="rebuttal/#temporal-stills"><img loading="lazy" src="rebuttal/media/yachtride-temporal.png" alt="Motion-aligned luma error comparison">Motion-aligned errors ↗</a></div>
+</div></section>
+<section id="resources"><div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">04 &nbsp; / &nbsp; Resources</div><h2>Reproduce the results</h2></div><p>Code, configurations and measurements are public. Training and inference require external weights and licensed datasets. The trained RIFT checkpoint is not yet available for download.</p></div>
+<div class="resources"><a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/blob/main/docs/INSTALL.md">Installation</a><a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/blob/main/docs/ASSETS.md">Required assets</a><a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/blob/main/docs/TRAINING.md">Training schedule</a><a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/blob/main/docs/TESTING.md">Evaluation protocol</a><a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/tree/main/docs/benchmarks">Data &amp; provenance</a><a href="benchmarks/PAPER_RUNTIME_H800.csv">H800 runtime data</a></div>
+</div></section>
+<section id="cite"><div class="wrap"><div class="foot"><h2>Citation</h2><button id="copy" aria-live="polite">Copy BibTeX</button></div>
+<p class="cite-note">Preferred citation from the <a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/blob/main/CITATION.cff">project repository</a>. The <a href="https://arxiv.org/abs/2611.01791">earlier arXiv preprint</a> has a different author list.</p>
+<pre tabindex="0">@misc{wang2026rift,
+  title = {RIFT: Residual-Informed Flow Transfer for One-Step Generative Video Compression},
+  author = {Qizhe Wang and Jiaye Fu and Feng Ye and Chuanmin Jia and Siwei Ma and Jiaqi Zhang},
+  year = {2026},
+  note = {Preprint},
+  url = {https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION}
+}</pre>
+<div class="foot"><a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/issues">Questions &amp; issues ↗</a><a href="#top">Back to top ↑</a></div></div></section>
+</main></body></html>

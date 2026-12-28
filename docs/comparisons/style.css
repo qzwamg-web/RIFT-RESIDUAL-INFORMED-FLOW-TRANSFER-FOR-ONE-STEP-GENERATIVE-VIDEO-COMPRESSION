@@ -1,5 +1,5 @@
 * { box-sizing: border-box; }
-:root { color-scheme: light; --ink: #172b3f; --muted: #67768a; --line: #e2e7ed; --rift: #087c70; --glc: #7550af; --paper: #f6f8fb; }
+:root { color-scheme: light; --ink: #171935; --muted: #67768a; --line: #e2e7ed; --rift: #5143bb; --glc: #236da6; --paper: #f6f7fc; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
 a { color: var(--rift); text-decoration: none; } a:hover { text-decoration: underline; }
 button, input, select { font: inherit; }
@@ -26,14 +26,14 @@ h1 { font-size: clamp(36px, 5.3vw, 65px); font-weight: 650; letter-spacing: -.05
 .scene-card img { width: 72px; height: 48px; object-fit: cover; border-radius: 5px; flex: 0 0 auto; }
 .scene-card strong { display: block; font-size: 13px; line-height: 1.4; }
 .scene-card small { display: block; font-size: 10px; color: var(--muted); margin-top: 4px; }
-.comparison-shell { padding: 24px; border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: 0 12px 36px #172b3f05; scroll-margin-top: 20px; }
+.comparison-shell { padding: 24px; border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: 0 12px 36px #17193505; scroll-margin-top: 20px; }
 .viewer-toolbar { display: flex; gap: 16px; justify-content: space-between; align-items: center; margin-bottom: 21px; }
 .viewer-toolbar .eyebrow { font-size: 10px; margin-bottom: 6px; }
 h2 { margin: 0; font-size: 24px; font-weight: 650; letter-spacing: -.035em; }
 .toolbar-controls { display: flex; align-items: center; gap: 10px; }
 .view-switch { display: flex; padding: 3px; border: 1px solid var(--line); border-radius: 8px; background: #f5f7fa; }
 .view-switch button { border: 0; padding: 8px 13px; font-size: 12px; border-radius: 5px; background: transparent; color: var(--muted); white-space: nowrap; }
-.view-switch button[aria-pressed="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 4px #172b3f14; }
+.view-switch button[aria-pressed="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 4px #17193514; }
 .quiet-button { border: 1px solid var(--line); border-radius: 8px; font-size: 25px; height: 38px; width: 40px; background: #fff; }
 .mode-row { display: flex; align-items: center; gap: 10px; margin-bottom: 17px; font-size: 12px; }
 .mode-row label { font-weight: 600; }

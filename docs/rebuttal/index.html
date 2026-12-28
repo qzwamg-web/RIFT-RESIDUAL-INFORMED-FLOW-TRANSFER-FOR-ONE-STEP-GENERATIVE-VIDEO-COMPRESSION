@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RIFT — Paper figures and comparisons</title>
   <style>
-    :root { font: 17px/1.55 system-ui, sans-serif; color: #162035; background: #f6f8fb; }
+    :root { font: 17px/1.55 "Segoe UI",Arial,sans-serif; color: #171935; background: #f6f8fb; }
     body { margin: 0; }
     main { max-width: 1160px; margin: auto; padding: 36px 24px 64px; }
-    a { color: #1c52a5; }
+    a { color: #5143bb; }
     nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
     h1 { font-size: clamp(2rem, 5vw, 3.3rem); line-height: 1.1; margin: 36px 0 12px; }
     h2 { font-size: 1.55rem; margin: 44px 0 10px; }
@@ -19,14 +19,15 @@
     figure { margin: 0; padding: 14px; background: #fff; border: 1px solid #dce2ec; border-radius: 9px; }
     figcaption { margin-top: 10px; }
     .curves { display: grid; gap: 16px; }
-    .scenes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 16px; }
+    .scenes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 470px), 1fr)); gap: 16px; }
   </style>
 </head>
 <body>
   <main>
     <nav aria-label="Project links">
+      <a href="../">← RIFT home</a>
       <a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION">RIFT repository</a>
-      <a href="../comparisons/">Original interactive gallery</a>
+      <a href="../comparisons/">Interactive gallery</a>
       <a href="#method">Architecture</a>
       <a href="#rd">Rate–distortion</a>
       <a href="#video">Video</a>
@@ -40,11 +41,11 @@
       <p>Decoder-visible evidence conditions one DiT evaluation per GOP. The DiT forms the restoration proposal, and RGI refines its direction and calibrates its gain.</p>
       <div class="curves">
         <figure>
-          <a href="media/framework.png"><img src="media/framework.png" alt="RIFT latent codec, DiT conditioning and RGI architecture"></a>
+          <a href="../project/figure1.png"><img src="../project/figure1.png" alt="RIFT latent codec, DiT conditioning and RGI architecture"></a>
           <figcaption>Fig. 1 · RIFT architecture and decoder conditioning.</figcaption>
         </figure>
         <figure>
-          <a href="media/rgi-components.png"><img src="media/rgi-components.png" loading="lazy" alt="Four panels of RGI estimator, gain and direction-restoration heads"></a>
+          <a href="../project/figure2.png"><img src="../project/figure2.png" loading="lazy" alt="Four panels of RGI estimator, gain and direction-restoration heads"></a>
           <figcaption>Fig. 2 · Multi-scale error, full-band RMS, base update and output modulation.</figcaption>
         </figure>
       </div>
@@ -96,7 +97,7 @@
         <source src="media/rift-10-sequences.mp4" type="video/mp4">
         <a href="media/rift-10-sequences.mp4">Open the comparison video</a>
       </video>
-      <p>Original, RIFT, GVC-RT, GLC-Video, GVC1D and YoDA in overview and detail views. The original 1080p rebuttal video runs for 2 minutes at 25 FPS. <a href="media/rift-10-sequences.mp4" download>Download MP4</a></p>
+      <p>Original, RIFT, GVC-RT, GLC-Video, GVC1D and YoDA in overview and detail views. The 1080p video runs for 2 minutes at 25 FPS. <a href="media/rift-10-sequences.mp4" download>Download MP4</a></p>
     </section>
     <section id="stills">
       <h2>Visual comparisons across 12 sequences</h2>

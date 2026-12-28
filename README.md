@@ -22,20 +22,11 @@ Jiaqi Zhang<sup>1†</sup>
 
 **Learned latent compression · residual-informed restoration · one DiT forward per GOP**
 
-[![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11-3776AB?logo=python&logoColor=white)](pyproject.toml)
-[![PyTorch](https://img.shields.io/badge/PyTorch-CUDA-EE4C2C?logo=pytorch&logoColor=white)](requirements-lock.txt)
-[![Endpoint](https://img.shields.io/badge/Model-RIFT-0F766E)](docs/FRAMEWORK.md)
-[![Benchmarks](https://img.shields.io/badge/Benchmarks-42%20videos-8B5CF6)](docs/benchmarks/DATASET_METRICS.csv)
-
-[Overview](#overview) · [Interactive comparisons](#interactive-comparisons) · [Benchmarks](#benchmarks) · [Quick start](#quick-start) · [Documentation](#documentation) · [Citation](#citation)
+<p><b><a href="https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/">Project website</a> &nbsp; · &nbsp; <a href="https://arxiv.org/abs/2611.01791">Earlier preprint</a> &nbsp; · &nbsp; <a href="https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/#video">Video</a> &nbsp; · &nbsp; <a href="https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/#results">Results</a> &nbsp; · &nbsp; <a href="https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/comparisons/">Compare frames</a></b></p>
 
 **English** | [简体中文](README.zh-CN.md)
 
-[**Drag to compare Original / GLC / RIFT →**](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/comparisons/)
-
 </div>
-
-[**Paper figures, visual comparisons and video**](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/)
 
 ## Overview
 
@@ -45,11 +36,11 @@ RIFT transfers a pretrained video flow prior to residuals produced by actual cod
 - Temporal reliability biases self-attention. Local latent modulation enters before patch embedding.
 - The DiT supplies the initial direction and magnitude. The Residual Geometry Inducer uses multi-scale error and local full-band RMS estimates to refine the direction and calibrate the gain before frozen VAE reconstruction.
 
-![RIFT framework](assets/framework.png)
+![RIFT framework](docs/project/figure1.png)
 
 <details><summary>RGI components</summary>
 
-![RGI component structure](assets/rgi-components.png)
+![RGI component structure](docs/project/figure2.png)
 
 </details>
 

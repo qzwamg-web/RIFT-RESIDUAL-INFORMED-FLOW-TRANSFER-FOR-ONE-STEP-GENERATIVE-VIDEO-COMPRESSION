@@ -22,19 +22,11 @@ Jiaqi Zhang<sup>1†</sup>
 
 **残差信息引导的一步生成式视频压缩**
 
-[![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11-3776AB?logo=python&logoColor=white)](pyproject.toml)
-[![PyTorch](https://img.shields.io/badge/PyTorch-CUDA-EE4C2C?logo=pytorch&logoColor=white)](requirements-lock.txt)
-[![Endpoint](https://img.shields.io/badge/Model-RIFT-0F766E)](docs/FRAMEWORK.md)
-
-[方法](#方法概览) · [交互对比](#交互对比) · [实验结果](#实验结果) · [快速开始](#快速开始) · [文档](#文档) · [引用](#引用)
+<p><b><a href="https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/">项目主页</a> &nbsp; · &nbsp; <a href="https://arxiv.org/abs/2611.01791">早期预印本</a> &nbsp; · &nbsp; <a href="https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/#video">视频对比</a> &nbsp; · &nbsp; <a href="https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/#results">实验数据</a> &nbsp; · &nbsp; <a href="https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/comparisons/">交互对比</a></b></p>
 
 [English](README.md) | **简体中文**
 
-[**拖动对比：原图 / GLC / RIFT →**](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/comparisons/)
-
 </div>
-
-[**论文图表、主观对比与视频**](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/)
 
 ## 方法概览
 
@@ -44,11 +36,11 @@ RIFT 将预训练视频流模型迁移到实际压缩残差。相近的解码 la
 - 时序可靠度调节 self-attention，局部 latent 调制在 patch embedding 前注入。
 - DiT 给出初始方向与幅度。RGI 根据多尺度误差和局部 full-band RMS 细调方向、校准增益，再由冻结的 VAE 解码器重建。
 
-![RIFT 架构](assets/framework.png)
+![RIFT 架构](docs/project/figure1.png)
 
 <details><summary>RGI 模块细节</summary>
 
-![RGI 模块细节](assets/rgi-components.png)
+![RGI 模块细节](docs/project/figure2.png)
 
 </details>
 
