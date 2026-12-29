@@ -8,7 +8,7 @@ Qizhe Wang<sup>1</sup> ·
 Jiaye Fu<sup>2</sup> ·
 Feng Ye<sup>3</sup> ·
 Qi Mao<sup>4</sup> ·
-Falei Luo<sup>5</sup> ·
+<a href="mailto:luofalei@xiaohongshu.com" title="luofalei@xiaohongshu.com">Falei Luo</a><sup>5</sup> ·
 Chuanmin Jia<sup>3</sup> ·
 Siwei Ma<sup>1</sup> ·
 Jiaqi Zhang<sup>1†</sup>
