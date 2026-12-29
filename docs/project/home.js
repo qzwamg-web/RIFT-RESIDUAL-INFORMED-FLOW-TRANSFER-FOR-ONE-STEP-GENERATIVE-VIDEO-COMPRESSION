@@ -169,6 +169,7 @@ function show(s){
     $(id).src='comparisons/'+s.methods[key].src
     $(id).alt=s.methods[key].label+' · '+s.title
   }
+  $('before').textContent=s.methods[left].label
   $('scene').textContent=s.title
   $('info').textContent=s.dataset+' · Frame '+s.frame
   $('rate').textContent=left==='glc'?s.methods.glc.bpp.toFixed(5)+' bpp estimated':'Uncompressed reference'

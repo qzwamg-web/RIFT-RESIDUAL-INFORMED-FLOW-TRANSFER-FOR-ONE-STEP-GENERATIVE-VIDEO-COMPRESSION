@@ -7,6 +7,7 @@
 Qizhe Wang<sup>1</sup> ·
 Jiaye Fu<sup>2</sup> ·
 Feng Ye<sup>3</sup> ·
+Qi Mao<sup>4</sup> ·
 Chuanmin Jia<sup>3</sup> ·
 Siwei Ma<sup>1</sup> ·
 Jiaqi Zhang<sup>1†</sup>
@@ -15,7 +16,8 @@ Jiaqi Zhang<sup>1†</sup>
 <p align="center">
 <sup>1</sup> School of Computer Science, Peking University<br>
 <sup>2</sup> School of Electronic and Computer Engineering, Peking University<br>
-<sup>3</sup> Wangxuan Institute of Computer Technology, Peking University
+<sup>3</sup> Wangxuan Institute of Computer Technology, Peking University<br>
+<sup>4</sup> School of Information and Communication Engineering, Communication University of China
 </p>
 
 <p align="center"><sub>† Corresponding author.</sub></p>
@@ -90,7 +92,7 @@ The original sequence-bpp and displayed-frame LPIPS labels are retained. Each me
 
 </details>
 
-## Revised results
+## Visual results
 
 [Paper figures and comparison video](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/) · [Rate–distortion plots](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#rd) · [Eight-method comparisons](https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/rebuttal/#stills)
 
@@ -208,14 +210,14 @@ If you find this work useful, please cite:
 ```bibtex
 @misc{wang2026rift,
   title = {RIFT: Residual-Informed Flow Transfer for One-Step Generative Video Compression},
-  author = {Qizhe Wang and Jiaye Fu and Feng Ye and Chuanmin Jia and Siwei Ma and Jiaqi Zhang},
+  author = {Qizhe Wang and Jiaye Fu and Feng Ye and Qi Mao and Chuanmin Jia and Siwei Ma and Jiaqi Zhang},
   year = {2026},
-  note = {Preprint},
+  note = {Project repository},
   url = {https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION}
 }
 ```
 
-Author order, affiliations and contribution markers follow the paper. For code questions, please [open an issue](https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/issues).
+This entry cites the project. For the earlier arXiv version, use the author list on its [record](https://arxiv.org/abs/2611.01791). For code questions, please [open an issue](https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/issues).
 
 ## Acknowledgments and licensing
 

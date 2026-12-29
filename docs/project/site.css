@@ -43,3 +43,9 @@ section:nth-of-type(odd){background:var(--tint)}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 Consolas,monospace;padding:24px;background:white;border:1px solid var(--line);border-radius:8px}
 @media(max-width:990px){.hero{grid-template-columns:1fr;gap:38px;padding-top:38px}.intro h2{max-width:670px;font-size:clamp(26px,5vw,40px)}.authors br{display:none}.sectionhead{grid-template-columns:1fr;gap:20px}.wrap{max-width:770px}.links{gap:14px}.authors{margin-top:18px}.actions{margin-top:18px}}
 @media(max-width:700px){header{position:static}nav{flex-wrap:wrap;height:auto;gap:8px;padding:12px 0}.links{order:3;justify-content:space-between;width:100%;font-size:13px;gap:4px}.eyebrow{font-size:10px}.intro h2{font-size:26px}.authors{font-size:15px}.actions a{padding:10px 14px;font-size:14px}.thumbs{gap:7px}.thumbs span{display:none}.thumbs button{aspect-ratio:1.5}.controls,.rates{font-size:11px;gap:6px;flex-wrap:wrap}.controls strong{font-size:14px}.rates select{max-width:70px}.frame b{top:9px;font-size:11px}.divider i{width:32px;line-height:32px;font-size:18px}.bench,.resources{grid-template-columns:1fr}.switch button, .foot{font-size:12px}.switch button{padding:7px 9px}.sectionhead p{font-size:16px}section{padding:40px 0}td,th{padding:10px;font-size:13px}.sectionhead{margin-bottom:22px}pre{font-size:12px;padding:16px}:root{scroll-padding-top:10px}}
+
+.authors{line-height:1.75;text-wrap:balance}
+.intro sup{font-size:.68em;color:var(--accent);line-height:0}
+.institutions{display:flex;flex-wrap:wrap;gap:2px 14px;color:var(--muted);font-size:14px;margin:10px 0 3px}
+.actions{flex-wrap:wrap}
+@media(max-width:700px){.institutions{font-size:13px}.rates select{max-width:90px}}
