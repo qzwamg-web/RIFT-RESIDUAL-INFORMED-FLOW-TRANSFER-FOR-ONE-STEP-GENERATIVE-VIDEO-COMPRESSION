@@ -6,9 +6,9 @@
 <title>RIFT — One-Step Generative Video Compression</title>
 <meta name="description" content="Explore RIFT from Peking University, Communication University of China, and Xiaohongshu. Compare reconstructed frames, watch video results and inspect measured coding rates across 42 sequences.">
 <meta property="og:image" content="https://qzwamg-web.github.io/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/comparisons/media/bosphorus/rift.webp">
-<link rel="stylesheet" href="project/site.css?v=2">
+<link rel="stylesheet" href="project/site.css?v=3">
 <link rel="icon" href="project/mark.svg">
-<script defer src="project/home.js?v=2"></script>
+<script defer src="project/home.js?v=3"></script>
 </head>
 <body>
 <header><nav class="wrap"><a class="logo" href="#top"><img src="project/mark.svg" width="34" alt="">RIFT</a>
@@ -22,7 +22,7 @@
 <h2>Residual-Informed Flow Transfer for One-Step Generative Video Compression</h2>
 <p class="authors">Qizhe&nbsp;Wang<sup>1</sup>, Jiaye&nbsp;Fu<sup>1</sup>, Feng&nbsp;Ye<sup>1</sup>, Qi&nbsp;Mao<sup>2</sup>, <a href="mailto:luofalei@xiaohongshu.com" title="luofalei@xiaohongshu.com">Falei&nbsp;Luo</a><sup>3</sup>, Chuanmin&nbsp;Jia<sup>1</sup>, Siwei&nbsp;Ma<sup>1</sup>, Jiaqi&nbsp;Zhang<sup>1†</sup></p>
 <div class="institutions"><span><sup>1</sup> Peking University</span><span><sup>2</sup> Communication University of China</span><span><sup>3</sup> Xiaohongshu</span></div><small>† Corresponding author</small>
-<div class="actions"><a class="primary" href="https://arxiv.org/abs/2611.01791">Earlier preprint ↗</a><a href="#video"><span aria-hidden="true">▷</span> Watch video</a></div>
+<div class="actions"><a class="primary" href="https://arxiv.org/abs/2611.01791">Earlier preprint ↗</a><a href="#results">Compare codecs ↓</a><a href="#video"><span aria-hidden="true">▷</span> Watch video</a></div>
 </div>
 <div class="viewer">
 <div class="frame" title="Drag to compare reconstructions">
@@ -38,10 +38,17 @@
 </div></div>
 <section id="method"><div class="wrap">
 <div class="sectionhead"><div><div class="eyebrow">01 &nbsp; / &nbsp; Method</div><h2>Direction and gain</h2></div>
-<p>Compression can preserve a scene while changing the direction of the residual needed to restore it. A video DiT predicts a correction from the decoded content and coding statistics. The Residual Geometry Inducer (RGI) then refines its direction and gain at each latent position.</p></div>
+<p>At different bitrates, the same scene can look almost identical in latent space yet need corrections in different directions. A video DiT predicts the direction and magnitude of the correction in one pass. The Residual Geometry Inducer (RGI) uses local error estimates to refine that direction and adjust the gain.</p></div>
 <div class="switch" id="arch"><button aria-pressed="true" data-file="project/figure1.png">Full architecture</button><button aria-pressed="false" data-file="project/figure2.png">RGI modules</button><button aria-pressed="false" data-file="rebuttal/media/residual-geometry.png">Residual geometry</button></div>
 <a class="diagram" href="project/figure1.png"><img loading="lazy" src="project/figure1.png" alt="RIFT codec, decoder conditioning and restoration paths"></a>
 <div class="foot"><a href="https://github.com/qzwamg-web/RIFT-RESIDUAL-INFORMED-FLOW-TRANSFER-FOR-ONE-STEP-GENERATIVE-VIDEO-COMPRESSION/blob/main/docs/FRAMEWORK.md">Architecture notes ↗</a><a href="rebuttal/#diagnostics">Ablations &amp; diagnostics ↗</a></div>
+<div class="calibration">
+<div><h3>One bitstream, two reconstructions</h3><p>Both decoders receive the same 0.0051 bpp stream. Look at the moving hand and the outline of the hair. Blue marks lower absolute luma error with RGI, red marks higher error.</p></div>
+<div class="triptych">
+<figure><img loading="lazy" width="410" height="250" src="project/uncalibrated.png" alt="Blurred hand and hair before calibration"><figcaption>Without RGI<small>LPIPS-VGG 0.3228 <span class="dist">DISTS 0.1019</span></small></figcaption></figure>
+<figure><img loading="lazy" width="410" height="250" src="project/calibrated.png" alt="Reconstruction with RGI showing separated fingers"><figcaption>Full RIFT<small>LPIPS-VGG 0.2672 <span class="dist">DISTS 0.0514</span></small></figcaption></figure>
+<figure><img loading="lazy" width="410" height="250" src="project/reduction.png" alt="Blue regions along the hand, forehead and shirt indicate reduced luma error"><figcaption>Error reduction<small>−16 <img class="scale" src="project/scale.png" alt="red through white to blue"> +16</small></figcaption></figure>
+</div></div>
 </div></section>
 <section id="video"><div class="wrap">
 <div class="sectionhead"><div><div class="eyebrow">02 &nbsp; / &nbsp; Motion</div><h2>Detail across frames</h2></div><p>Follow the same moving regions across ten sequences. Each clip pairs a full view with two aligned crops to show how texture and edges change over time.</p></div>
@@ -49,10 +56,46 @@
 <div class="foot"><a href="rebuttal/#temporal-stills">Temporal error maps ↗</a><a download href="rebuttal/media/rift-10-sequences.mp4">Download MP4 · 74 MB ↓</a></div>
 </div></section>
 <section id="results"><div class="wrap">
-<div class="sectionhead"><div><div class="eyebrow">03 &nbsp; / &nbsp; Benchmarks</div><h2>Rate and quality</h2></div><p>We evaluate 96 frames from each of 42 sequences at native 1080p. Select a dataset to inspect RIFT at four operating points. Rates count the rANS payload per displayed pixel. Lower LPIPS and DISTS indicate better perceptual quality.</p></div>
-<div class="switch" id="datasets"><button aria-pressed="true">HEVC-B</button><button aria-pressed="false">UVG</button><button aria-pressed="false">MCL-JCV</button></div>
-<div id="tables"><table aria-label="RIFT on HEVC-B" ><thead><tr><th>QP</th><th>Bits / pixel</th><th>PSNR ↑ (dB)</th><th>LPIPS-VGG ↓</th><th>LPIPS-Alex ↓</th><th>DISTS ↓</th></tr></thead><tbody><tr><td>0</td><td>0.01955</td><td>28.60</td><td>0.2259</td><td>0.1095</td><td>0.0469</td></tr><tr><td>16</td><td>0.01271</td><td>27.75</td><td>0.2500</td><td>0.1261</td><td>0.0542</td></tr><tr><td>39</td><td>0.00989</td><td>27.21</td><td>0.2657</td><td>0.1382</td><td>0.0586</td></tr><tr><td>63</td><td>0.00625</td><td>26.14</td><td>0.3042</td><td>0.1689</td><td>0.0725</td></tr></tbody></table><table aria-label="RIFT on UVG" hidden><thead><tr><th>QP</th><th>Bits / pixel</th><th>PSNR ↑ (dB)</th><th>LPIPS-VGG ↓</th><th>LPIPS-Alex ↓</th><th>DISTS ↓</th></tr></thead><tbody><tr><td>0</td><td>0.01670</td><td>31.63</td><td>0.2012</td><td>0.0947</td><td>0.0476</td></tr><tr><td>16</td><td>0.01065</td><td>30.77</td><td>0.2244</td><td>0.1116</td><td>0.0587</td></tr><tr><td>39</td><td>0.00836</td><td>30.19</td><td>0.2406</td><td>0.1255</td><td>0.0653</td></tr><tr><td>63</td><td>0.00533</td><td>28.94</td><td>0.2734</td><td>0.1437</td><td>0.0792</td></tr></tbody></table><table aria-label="RIFT on MCL-JCV" hidden><thead><tr><th>QP</th><th>Bits / pixel</th><th>PSNR ↑ (dB)</th><th>LPIPS-VGG ↓</th><th>LPIPS-Alex ↓</th><th>DISTS ↓</th></tr></thead><tbody><tr><td>0</td><td>0.01719</td><td>30.65</td><td>0.2205</td><td>0.0985</td><td>0.0581</td></tr><tr><td>16</td><td>0.01086</td><td>29.74</td><td>0.2450</td><td>0.1160</td><td>0.0689</td></tr><tr><td>39</td><td>0.00850</td><td>29.20</td><td>0.2597</td><td>0.1280</td><td>0.0756</td></tr><tr><td>63</td><td>0.00542</td><td>28.02</td><td>0.2946</td><td>0.1564</td><td>0.0932</td></tr></tbody></table></div>
+<div class="sectionhead"><div><div class="eyebrow">03 &nbsp; / &nbsp; Benchmarks</div><h2>Quality at 0.010 bpp</h2></div><p>Across 42 sequences, we compare 96 frames per video. Select a benchmark to see where RIFT preserves more detail and how that affects pixel accuracy and motion consistency.</p></div>
+<div class="switch" id="datasets" aria-label="Benchmark"><button aria-pressed="true">HEVC-B</button><button aria-pressed="false">UVG</button><button aria-pressed="false">MCL-JCV</button></div>
+<div id="matched"><table aria-label="Comparison at 0.010 bpp on HEVC-B"><thead><tr><th>Method</th><th>LPIPS<span class="unit">-VGG ↓</span></th><th>DISTS ↓</th><th>PSNR ↑ <span class="unit">(dB)</span></th><th>Warp<span class="wide"> error</span> ↓ <span class="unit">(×10⁻³)</span></th></tr></thead><tbody>
+<tr><td>RIFT</td><td><strong>0.2650</strong></td><td>0.0584</td><td>27.24</td><td><strong>1.498</strong></td></tr>
+<tr><td>GNVC-VD</td><td>0.2671</td><td>0.0750</td><td>28.38</td><td>—</td></tr>
+<tr><td>YoDA</td><td>0.3387</td><td><strong>0.0557</strong></td><td>25.14</td><td>3.747</td></tr>
+<tr><td>GVC-RT</td><td>0.2959</td><td>0.0901</td><td>26.14</td><td>3.023</td></tr>
+<tr><td>GVC1D</td><td>0.2998</td><td>0.0793</td><td>26.60</td><td>1.528</td></tr>
+<tr><td>DCVC-UF</td><td>0.3856</td><td>0.1483</td><td><strong>32.13</strong></td><td>—</td></tr>
+</tbody></table>
+<table aria-label="Comparison at 0.010 bpp on UVG" hidden><thead><tr><th>Method</th><th>LPIPS<span class="unit">-VGG ↓</span></th><th>DISTS ↓</th><th>PSNR ↑ <span class="unit">(dB)</span></th><th>Warp<span class="wide"> error</span> ↓ <span class="unit">(×10⁻³)</span></th></tr></thead><tbody>
+<tr><td>RIFT</td><td>0.2286</td><td>0.0604</td><td>30.62</td><td><strong>0.604</strong></td></tr>
+<tr><td>GNVC-VD</td><td><strong>0.2284</strong></td><td>0.0779</td><td>31.75</td><td>—</td></tr>
+<tr><td>YoDA</td><td>—</td><td><strong>0.0535</strong></td><td>28.23</td><td>1.868</td></tr>
+<tr><td>GVC-RT</td><td>0.2369</td><td>0.0794</td><td>28.48</td><td>1.219</td></tr>
+<tr><td>GVC1D</td><td>0.2661</td><td>0.0865</td><td>29.98</td><td>—</td></tr>
+<tr><td>DCVC-UF</td><td>0.3221</td><td>0.1498</td><td><strong>35.65</strong></td><td>—</td></tr>
+</tbody></table>
+<table aria-label="Comparison at 0.010 bpp on MCL-JCV" hidden><thead><tr><th>Method</th><th>LPIPS<span class="unit">-VGG ↓</span></th><th>DISTS ↓</th><th>PSNR ↑ <span class="unit">(dB)</span></th><th>Warp<span class="wide"> error</span> ↓ <span class="unit">(×10⁻³)</span></th></tr></thead><tbody>
+<tr><td>RIFT</td><td><strong>0.2500</strong></td><td>0.0711</td><td>29.56</td><td>2.826</td></tr>
+<tr><td>GNVC-VD</td><td>0.2524</td><td>0.0885</td><td>30.88</td><td>—</td></tr>
+<tr><td>YoDA</td><td>—</td><td><strong>0.0660</strong></td><td>27.63</td><td>4.399</td></tr>
+<tr><td>GVC-RT</td><td>0.2637</td><td>0.0961</td><td>27.65</td><td>4.292</td></tr>
+<tr><td>GVC1D</td><td>0.2651</td><td>0.0828</td><td>29.77</td><td><strong>2.317</strong></td></tr>
+<tr><td>DCVC-UF</td><td>0.3757</td><td>0.1803</td><td><strong>34.28</strong></td><td>—</td></tr>
+</tbody></table>
+</div>
+<p class="insight" id="finding" aria-live="polite">On HEVC-B, RIFT has the lowest LPIPS-VGG and warping error among the methods shown. YoDA has the lowest DISTS, and DCVC-UF has the highest PSNR.</p>
+<p class="protocol">Bold values mark the best available result. A dash means no compatible measurement spans this rate. We interpolate in log bitrate, using 1920 × 1080 for spatial metrics and 1888 × 1080 for motion. RIFT counts payload bits. GVC1D estimates rate, GNVC-VD supplies rate points, and the remaining methods include stream overhead.</p>
+<div class="foot"><a href="benchmarks/PAPER_MATCHED_1080.csv" download>Matched results ↓</a><a href="benchmarks/PAPER_EWARP_1080.csv" download>Warping error measurements ↓</a></div>
+<details class="qp"><summary>RIFT at four operating points</summary><div id="tables"><table aria-label="RIFT on HEVC-B" ><thead><tr><th>QP</th><th>Bits / pixel</th><th>PSNR ↑ <span class="unit">(dB)</span></th><th>LPIPS<span class="unit">-VGG ↓</span></th><th>LPIPS-Alex ↓</th><th>DISTS ↓</th></tr></thead><tbody><tr><td>0</td><td>0.01955</td><td>28.60</td><td>0.2259</td><td>0.1095</td><td>0.0469</td></tr><tr><td>16</td><td>0.01271</td><td>27.75</td><td>0.2500</td><td>0.1261</td><td>0.0542</td></tr><tr><td>39</td><td>0.00989</td><td>27.21</td><td>0.2657</td><td>0.1382</td><td>0.0586</td></tr><tr><td>63</td><td>0.00625</td><td>26.14</td><td>0.3042</td><td>0.1689</td><td>0.0725</td></tr></tbody></table><table aria-label="RIFT on UVG" hidden><thead><tr><th>QP</th><th>Bits / pixel</th><th>PSNR ↑ <span class="unit">(dB)</span></th><th>LPIPS<span class="unit">-VGG ↓</span></th><th>LPIPS-Alex ↓</th><th>DISTS ↓</th></tr></thead><tbody><tr><td>0</td><td>0.01670</td><td>31.63</td><td>0.2012</td><td>0.0947</td><td>0.0476</td></tr><tr><td>16</td><td>0.01065</td><td>30.77</td><td>0.2244</td><td>0.1116</td><td>0.0587</td></tr><tr><td>39</td><td>0.00836</td><td>30.19</td><td>0.2406</td><td>0.1255</td><td>0.0653</td></tr><tr><td>63</td><td>0.00533</td><td>28.94</td><td>0.2734</td><td>0.1437</td><td>0.0792</td></tr></tbody></table><table aria-label="RIFT on MCL-JCV" hidden><thead><tr><th>QP</th><th>Bits / pixel</th><th>PSNR ↑ <span class="unit">(dB)</span></th><th>LPIPS<span class="unit">-VGG ↓</span></th><th>LPIPS-Alex ↓</th><th>DISTS ↓</th></tr></thead><tbody><tr><td>0</td><td>0.01719</td><td>30.65</td><td>0.2205</td><td>0.0985</td><td>0.0581</td></tr><tr><td>16</td><td>0.01086</td><td>29.74</td><td>0.2450</td><td>0.1160</td><td>0.0689</td></tr><tr><td>39</td><td>0.00850</td><td>29.20</td><td>0.2597</td><td>0.1280</td><td>0.0756</td></tr><tr><td>63</td><td>0.00542</td><td>28.02</td><td>0.2946</td><td>0.1564</td><td>0.0932</td></tr></tbody></table></div>
 <div class="foot"><a href="benchmarks/PAPER_RD_1080.csv" download>1080p measurements ↓</a><a href="rebuttal/#rd">All rate–distortion curves ↗</a></div>
+</details>
+<h3 class="plot-title">Quality across bitrates</h3>
+<div id="curves" class="switch" aria-label="Rate–distortion plot">
+<button aria-pressed="true" data-file="project/spatial.png">1080p quality</button>
+<button aria-pressed="false" data-file="project/temporal.png">Motion</button>
+<button aria-pressed="false" data-file="project/resized.png">720p quality</button></div>
+<a class="diagram" id="chart" href="project/spatial.png"><img loading="lazy" src="project/spatial.png" alt="LPIPS-VGG, DISTS and PSNR across three benchmarks"></a>
+<div class="foot"><span class="protocol" id="plot-note" aria-live="polite">Solid purple marks RIFT. YoDA has LPIPS-VGG measurements only for HEVC-B in these records.</span><a href="rebuttal/#rd">Extended comparisons ↗</a></div>
 <div class="bench"><a href="rebuttal/#stills"><img loading="lazy" src="rebuttal/media/qualitative/11-shakendry.jpg" alt="Eight-method comparison with identical crops">12 scenes · 8 methods ↗</a><a href="rebuttal/#temporal-stills"><img loading="lazy" src="rebuttal/media/yachtride-temporal.png" alt="Motion-aligned luma error comparison">Motion-aligned errors ↗</a></div>
 </div></section>
 <section id="resources"><div class="wrap">

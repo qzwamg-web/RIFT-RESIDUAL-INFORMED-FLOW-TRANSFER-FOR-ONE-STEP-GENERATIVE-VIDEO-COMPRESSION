@@ -54,23 +54,23 @@
       <h2>Rate–distortion and temporal quality</h2>
       <div class="curves">
         <figure>
-          <h3>1080p perceptual quality</h3>
-          <a href="media/rd-perceptual-1080p.png"><img src="media/rd-perceptual-1080p.png" alt="1080p LPIPS-VGG, LPIPS-Alex, DISTS and Patch FID versus bitrate across three datasets"></a>
-          <figcaption>1080p HEVC-B, UVG and MCL-JCV. The dagger on YoDA marks FID digitized from its paper. <a href="media/rd-perceptual-1080p-full.png">Full vertical ranges</a></figcaption>
+          <h3>Native 1080p quality</h3>
+          <a href="../project/spatial.png"><img src="../project/spatial.png" alt="LPIPS-VGG, DISTS and PSNR by bitrate"></a>
+          <figcaption>The three columns show HEVC-B, UVG and MCL-JCV. <a href="../benchmarks/PAPER_MATCHED_1080.csv">Download the comparison at 0.010 bpp</a>.</figcaption>
         </figure>
         <figure>
-          <h3>1080p PSNR</h3>
-          <a href="media/rd-psnr-1080p.png"><img src="media/rd-psnr-1080p.png" loading="lazy" alt="1080p PSNR versus bitrate across three datasets"></a>
-          <figcaption>Native 1080p PSNR.</figcaption>
+          <h3>Extended spatial comparisons</h3>
+          <a href="media/rd-perceptual-1080p-full.png"><img src="media/rd-perceptual-1080p-full.png" loading="lazy" alt="Full LPIPS-VGG, LPIPS-Alex, DISTS and patch FID curves"></a>
+          <figcaption>YoDA FID was digitized from its paper. <a href="media/rd-psnr-1080p.png">Additional PSNR curves</a> · <a href="media/rd-perceptual-1080p.png">Perceptual detail</a></figcaption>
         </figure>
         <figure>
           <h3>720p rate–distortion</h3>
-          <a href="media/rd-720p.png"><img src="media/rd-720p.png" loading="lazy" alt="720p PSNR, LPIPS-VGG, DISTS and Patch FID versus bitrate across three datasets"></a>
+          <a href="../project/resized.png"><img src="../project/resized.png" loading="lazy" alt="720p PSNR, LPIPS-VGG, DISTS and Patch FID versus bitrate across three datasets"></a>
           <figcaption>720p rate–distortion on bicubic-antialiased resized sources.</figcaption>
         </figure>
         <figure>
           <h3>1080p temporal quality</h3>
-          <a href="media/rd-temporal-1080p.png"><img src="media/rd-temporal-1080p.png" loading="lazy" alt="1080p warping error versus bitrate across three datasets"></a>
+          <a href="../project/temporal.png"><img src="../project/temporal.png" loading="lazy" alt="1080p warping error versus bitrate across three datasets"></a>
           <figcaption>95 adjacent pairs per sequence in the shared 1888 × 1080 view. GLC-Video and GVC1D use entropy-estimated rates here.</figcaption>
         </figure>
       </div>

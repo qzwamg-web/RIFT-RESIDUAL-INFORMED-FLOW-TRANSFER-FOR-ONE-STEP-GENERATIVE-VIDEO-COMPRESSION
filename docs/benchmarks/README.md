@@ -4,6 +4,8 @@
 
 | File | Measurements |
 |---|---|
+| [PAPER_MATCHED_1080.csv](PAPER_MATCHED_1080.csv) | Interpolated means at 0.010 bpp in log rate. Empty cells have no compatible bracketing points. Warping error is recorded without the display multiplier. |
+| [PAPER_EWARP_1080.csv](PAPER_EWARP_1080.csv) | Complete benchmark means over 95 adjacent pairs per sequence, common-view rate and reconstruction-flow warping error |
 | [PAPER_RD_1080.csv](PAPER_RD_1080.csv) | Native 1080p spatial points, with method and rate provenance |
 | [PAPER_GNVC_VD.csv](PAPER_GNVC_VD.csv) | Supplied GNVC-VD points at 1080p |
 | [PAPER_YODA_FID.csv](PAPER_YODA_FID.csv) | YoDA FID points digitized from the authors' Fig. 6 at 1080p |
@@ -15,7 +17,7 @@
 
 VVC rate–distortion curves are published points. The VTM-17.0 images in
 the eight-method gallery are local runs. The YoDA FID sampling protocol is
-unspecified by its source, which is marked with a dagger on the main plot.
+unspecified by its source. LPIPS-VGG and LPIPS-Alex are distinct series.
 RIFT temporal comparisons use the shared 1888×1080 view and include GOP
 boundaries. [Figure and video provenance](../rebuttal/ASSETS.json).
 

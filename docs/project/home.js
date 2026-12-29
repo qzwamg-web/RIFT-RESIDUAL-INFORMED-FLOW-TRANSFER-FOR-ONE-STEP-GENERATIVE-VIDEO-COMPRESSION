@@ -186,15 +186,31 @@ document.querySelectorAll('.thumbs button').forEach((b,i)=>b.onclick=()=>{
 $('mode').onchange=()=>show(current)
 $('split').oninput=()=> $('split').parentElement.style.setProperty('--pos',$('split').value+'%')
 selectScene()
-for(const id of ['arch','datasets']){
+const findings=[
+  $('finding').textContent,
+  'On UVG, RIFT and GNVC-VD differ by only 0.0002 in LPIPS-VGG. RIFT has 0.0175 lower DISTS, while GNVC-VD gains 1.13 dB in PSNR.',
+  'On MCL-JCV, RIFT improves PSNR by 1.91 dB and lowers warping error by 34.2% compared with GVC-RT. GVC1D has the lowest warping error.'
+]
+const notes=[
+  $('plot-note').textContent,
+  'Lower warping error indicates greater consistency across adjacent frames. GLC-Video and GVC1D use estimated rates.',
+  'We resize the source to 1280 × 720 using bicubic interpolation with antialiasing. The last row compares patch FID.'
+]
+for(const id of ['arch','datasets','curves']){
   const buttons=$(id).querySelectorAll('button')
   buttons.forEach((button,index)=>button.onclick=()=>{
     buttons.forEach(b=>b.setAttribute('aria-pressed',b===button))
-    if(id==='arch'){
-      const view=document.querySelector('.diagram')
-      view.href=view.firstElementChild.src=button.dataset.file
-      view.firstElementChild.alt=button.textContent
-    }else document.querySelectorAll('table').forEach((t,i)=>t.hidden=i!==index)
+    if(id==='datasets'){
+      for(const container of ['matched','tables']){
+        $(container).querySelectorAll('table').forEach((t,i)=>t.hidden=i!==index)
+      }
+      $('finding').textContent=findings[index]
+      return
+    }
+    const view=id==='arch'?document.querySelector('#method .diagram'):$('chart')
+    view.href=view.firstElementChild.src=button.dataset.file
+    view.firstElementChild.alt=button.textContent
+    if(id==='curves')$('plot-note').textContent=notes[index]
   })
 }
 $('copy').onclick=async()=>{
